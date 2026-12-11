@@ -1275,6 +1275,20 @@ MD5sum: c620075c23ec327397b8029907add695
 SHA1: fd1a8853b22402c3bd1c4fadbe4da1a6896655b2
 SHA256: be1eea6f5129c05dd6586d4e6ba577bea07c3135c7c25600b3b9e189763de833
 
+Package: tagparser
+Architecture: aarch64
+Installed-Size: 2088
+Maintainer: @termux
+Version: 12.5.4-2
+Homepage: https://github.com/Martchus/tagparser
+Depends: libc++, libc++utilities, zlib
+Description: C++ library for reading and writing MP4 (iTunes), ID3, Vorbis, Opus, FLAC and Matroska tags
+Filename: ./tagparser_12.5.4-2_aarch64.deb
+Size: 423944
+MD5sum: 3a380e928f85421567c5e6146fef5932
+SHA1: cf77bc3917739794bef3dcaf9865e8efa927e520
+SHA256: a4b163d75b6665a84a6856134c6160cc326576e1404cbf393308ed029c80a4a4
+
 Package: tmux
 Architecture: aarch64
 Installed-Size: 1384
