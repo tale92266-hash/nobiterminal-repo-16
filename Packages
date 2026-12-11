@@ -1374,6 +1374,33 @@ MD5sum: dfbac428467317cd0a03c0a4f1613498
 SHA1: e17aa0d5acf703e1a81b11bff2961807f67c76f7
 SHA256: 7a052f24ef7c3e49d55262cf86bc4bad5a00ee51efcf76c9430e357d0cb99f94
 
+Package: xxhash-static
+Architecture: aarch64
+Installed-Size: 52
+Maintainer: @termux
+Version: 0.8.4-1
+Homepage: https://cyan4973.github.io/xxHash/
+Depends: xxhash (= 0.8.4-1)
+Description: Static libraries for xxhash
+Filename: ./xxhash-static_0.8.4-1_aarch64.deb
+Size: 8552
+MD5sum: ab78f2c720ae5422267f6f7d35268f97
+SHA1: 5cd0ad1208a9b522c3e5cc5ceefc7f3c72b63c13
+SHA256: ba7f3b6befa3c77fb52669935453982637eb2707b8227af4bfbb35f28ad07b4e
+
+Package: xxhash
+Architecture: aarch64
+Installed-Size: 420
+Maintainer: @termux
+Version: 0.8.4-1
+Homepage: https://cyan4973.github.io/xxHash/
+Description: Extremely fast non-cryptographic hash algorithm
+Filename: ./xxhash_0.8.4-1_aarch64.deb
+Size: 80240
+MD5sum: 3d6a77bd7225644f06cb1f332049f18f
+SHA1: a8afdb1c3c70e3a23966c4f7de77b8818edc39ca
+SHA256: f3d03bdad75b844b84c49a09b64882c17c3231fbff45a8532efba1a52fa72301
+
 Package: zrok2
 Architecture: aarch64
 Installed-Size: 104108
