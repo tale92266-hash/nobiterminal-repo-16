@@ -715,6 +715,20 @@ MD5sum: f48c38a1c74f65c4ea745741b94e53ed
 SHA1: 1dc99a94db992c3ed76c3bccf81e4f82719a2873
 SHA256: 98f74fe9d23f87abcaaf801b1d142bb7eaef0d4e4e88b868e3b548ff62dafb0f
 
+Package: lrzip
+Architecture: aarch64
+Installed-Size: 656
+Maintainer: @termux
+Version: 1:0.7.4-1
+Homepage: https://github.com/ckolivas/lrzip
+Depends: bash, libbz2, libc++, liblz4, liblzo, zlib
+Description: A compression utility that excels at compressing large files
+Filename: ./lrzip_1:0.7.4-1_aarch64.deb
+Size: 219812
+MD5sum: 905708cd6a3f8a6453d1119b5133a456
+SHA1: 4299fa10f12bdb9bf22a42c60a844bb8cc199058
+SHA256: 086176ee769224151249f77bebbec845253a77c4bf8f0017d2ea525a8d93acf2
+
 Package: maintainerr
 Architecture: aarch64
 Installed-Size: 191980
