@@ -1,3 +1,45 @@
+Package: aspnetcore-runtime-11.0
+Architecture: aarch64
+Installed-Size: 26600
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-runtime-11.0 (= 11.0.1-1)
+Description: ASP.NET Core 11.0 Runtime
+Filename: ./aspnetcore-runtime-11.0_11.0.1-1_aarch64.deb
+Size: 7147952
+MD5sum: 8eab3dba4d9f81f2c398b6016b4422f5
+SHA1: b87a6f2cfa304551f3943c09e95c34790ba77c33
+SHA256: f82ca5b502b0fc9b25fc3df0de291941b2645eb6d2da030d5ce3f7e1c22368c8
+
+Package: aspnetcore-runtime-dbg-11.0
+Architecture: aarch64
+Installed-Size: 5928
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: aspnetcore-runtime-11.0 (= 11.0.1-1)
+Description: ASP.NET Core 11.0 Runtime Managed Debug Symbols
+Filename: ./aspnetcore-runtime-dbg-11.0_11.0.1-1_aarch64.deb
+Size: 1673532
+MD5sum: 7840bbbcd8c9f6ae7a9d08da005d1a71
+SHA1: 9532f12b91d6e6b2d4f3abb7624f20229ca933d2
+SHA256: 4f73151eae1d34d23dd74fcb82e63b7ee2e8b87b82a82b02b6d054536fc4c55c
+
+Package: aspnetcore-targeting-pack-11.0
+Architecture: aarch64
+Installed-Size: 48388
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: ASP.NET Core 11.0 Targeting Pack
+Filename: ./aspnetcore-targeting-pack-11.0_11.0.1-1_aarch64.deb
+Size: 3473960
+MD5sum: 6762052b66a7f0d80533a6d227aba313
+SHA1: df15ff21b6d898a2807218f50ae94cff153d7b9b
+SHA256: 809578985b07ea37a2e57eb6a4bdcbba27e7605dde9446ee504add5783089f26
+
 Package: atuin
 Architecture: aarch64
 Installed-Size: 60964
@@ -24,6 +66,133 @@ Size: 12868616
 MD5sum: 86ce890a615970463f41295dd6d3422e
 SHA1: 1ce4a0a9576ed4ebf965cc85b343fae6d51584e6
 SHA256: 50cc3fbceb25373191a240d8055b6172f3f4a86b283d11c05552ef2d97d971ef
+
+Package: dotnet-apphost-pack-11.0
+Architecture: aarch64
+Installed-Size: 8160
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Description: .NET 11.0 Targeting Pack
+Filename: ./dotnet-apphost-pack-11.0_11.0.1-1_aarch64.deb
+Size: 2495832
+MD5sum: d42eac9ea80ba069f3a645dd2baa0e86
+SHA1: a85ae074905c55dac00463c0d352a15a64ca0443
+SHA256: 8d4967b9828b6979f028417932a8603654d6e10b8ecb399885ca96bf22ad6437
+
+Package: dotnet-host-11.0
+Architecture: aarch64
+Installed-Size: 556
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Conflicts: dotnet-host-8.0, dotnet-host-9.0, dotnet-host-10.0
+Description: .NET 11.0 Host
+Filename: ./dotnet-host-11.0_11.0.1-1_aarch64.deb
+Size: 173940
+MD5sum: 04c085d0d51301a9f9926beae37a7a22
+SHA1: b3460bf3f47af5d633b93b2be39c9e67fe58f5b1
+SHA256: 50ae2066279a679d22048bf82c26b583937973b35a367e7ed157022afb3e41b0
+
+Package: dotnet-hostfxr-11.0
+Architecture: aarch64
+Installed-Size: 388
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 11.0 Host Resolver
+Filename: ./dotnet-hostfxr-11.0_11.0.1-1_aarch64.deb
+Size: 122004
+MD5sum: ac37d0f1712237a83ee68abcc6d7faa8
+SHA1: 7f463fa69386d9da21921e5b092d2690b607d593
+SHA256: 2c3e472bc724832c12ea63dc36f477c17fec08e4a6f59bdf0370cbb51ed7a371
+
+Package: dotnet-runtime-11.0
+Architecture: aarch64
+Installed-Size: 88676
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-hostfxr-11.0 (= 11.0.1-1), libandroid-posix-semaphore, libicu, openssl, zlib
+Description: .NET 11.0 Runtime
+Filename: ./dotnet-runtime-11.0_11.0.1-1_aarch64.deb
+Size: 22659444
+MD5sum: b62270e093d8e21960f68588a3d14c87
+SHA1: a7ee6cf41f691ba5502d541eb6c23910270712b1
+SHA256: 5bfc6bb7b0fe32244b705dbc3a99d6ddec6ce130a1cc604e5dcff51d5114495c
+
+Package: dotnet-runtime-dbg-11.0
+Architecture: aarch64
+Installed-Size: 9804
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-runtime-11.0 (= 11.0.1-1)
+Description: .NET 11.0 Runtime Managed Debug Symbols
+Filename: ./dotnet-runtime-dbg-11.0_11.0.1-1_aarch64.deb
+Size: 3185784
+MD5sum: 0fab5df57d19bbe0c75decc86cb68acd
+SHA1: 99c8c9f3d007e24cff7b17b1a17fe6ea40711e49
+SHA256: 2dd40561ae0ca100e0703279423612a857c52e6b27945e292a0adbece904b634
+
+Package: dotnet-sdk-dbg-11.0
+Architecture: aarch64
+Installed-Size: 10456
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-sdk-11.0 (= 11.0.1-1)
+Description: .NET 11.0 SDK Managed Debug Symbols
+Filename: ./dotnet-sdk-dbg-11.0_11.0.1-1_aarch64.deb
+Size: 3348124
+MD5sum: 6510630ef408ce5fbfd1a0226c2e78ff
+SHA1: a2b9650595f29ebfec8e5528845ba4b1e0c62e6a
+SHA256: 8407b80ac2e05477de3dba0bd64e45b3f2241f4a2d376c6949d63ff4f35800c8
+
+Package: dotnet-targeting-pack-11.0
+Architecture: aarch64
+Installed-Size: 43304
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 11.0 Targeting Pack
+Filename: ./dotnet-targeting-pack-11.0_11.0.1-1_aarch64.deb
+Size: 3297416
+MD5sum: 8e1b601267f0c06d99bd0bbd4228b173
+SHA1: fbdca227035c9b31d20347046dcebd903bf3f833
+SHA256: 9cf21d3223c11e3fe0d7bed1ec2e70ab7318c146a875f7db89c9b96133230f3d
+
+Package: dotnet-templates-11.0
+Architecture: aarch64
+Installed-Size: 10428
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: dotnet-host
+Description: .NET 11.0 Templates
+Filename: ./dotnet-templates-11.0_11.0.1-1_aarch64.deb
+Size: 3026828
+MD5sum: ef0da60c71b0e91a6ffbedc06f6f63dc
+SHA1: 14f3e8f5f6687c3a8d70b6622e01523ae5e47764
+SHA256: 3f0ea6927a611592da68977c1cb547dc9ced97f91defdce087672912606ee459
+
+Package: dotnet11.0
+Architecture: aarch64
+Installed-Size: 52
+Maintainer: @termux
+Version: 11.0.1-1
+Homepage: https://dotnet.microsoft.com/en-us/
+Depends: aspnetcore-runtime-11.0, dotnet-host, dotnet-runtime-11.0
+Conflicts: dotnet8.0, dotnet9.0, dotnet10.0
+Suggests: dotnet-sdk-11.0
+Description: .NET 11.0
+Filename: ./dotnet11.0_11.0.1-1_aarch64.deb
+Size: 2000
+MD5sum: a468a51d33ddd9d515edcadeb0b2e85d
+SHA1: cf9d21ded2b7f420334beb407beabfd170aa7369
+SHA256: e706815044b0a4628b9d8c07c7299e507f212a8f6cf711cd2a56729aca8b77ab
 
 Package: erlang-doc
 Architecture: all
