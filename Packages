@@ -263,6 +263,20 @@ MD5sum: a468a51d33ddd9d515edcadeb0b2e85d
 SHA1: cf9d21ded2b7f420334beb407beabfd170aa7369
 SHA256: e706815044b0a4628b9d8c07c7299e507f212a8f6cf711cd2a56729aca8b77ab
 
+Package: duckdb
+Architecture: aarch64
+Installed-Size: 52572
+Maintainer: @termux
+Version: 2.0.1-3
+Homepage: https://duckdb.org/
+Depends: libduckdb (= 2.0.1-3)
+Description: DuckDB Command Line Interface (CLI) shell
+Filename: ./duckdb_2.0.1-3_aarch64.deb
+Size: 11199088
+MD5sum: 17cd024ea6078901f94581261ed9c741
+SHA1: 4b6ac75da506e52feb0ce90096e1d076237fcb66
+SHA256: c07dbf56957fcc6d6397231fc5c4ecd350cf5c35b0fbe5d033479512b9637d44
+
 Package: erlang-doc
 Architecture: all
 Installed-Size: 122288
@@ -637,6 +651,34 @@ Size: 702300
 MD5sum: 2ab4c0b4cd32fedddac67a3081f9b284
 SHA1: dd29bd78768c875b04e1068def12d4de726bd3c3
 SHA256: bf11bada01aa48761225ad1f8bb8a0d6d54a1c16aa70c4d0f5079340636e1c03
+
+Package: libduckdb-static
+Architecture: aarch64
+Installed-Size: 174112
+Maintainer: @termux
+Version: 2.0.1-3
+Homepage: https://duckdb.org/
+Depends: libduckdb (= 2.0.1-3)
+Description: Static libraries for libduckdb
+Filename: ./libduckdb-static_2.0.1-3_aarch64.deb
+Size: 18079816
+MD5sum: 36601974b6a544e05d7c1147638006a0
+SHA1: 0ae757c6eb1ff5040c1b7ca9aea1ffd8559390be
+SHA256: 8625b8ea49187ac94b851a269144bd896e53dd2d3ceff6b9ee1ae1e0d452060a
+
+Package: libduckdb
+Architecture: aarch64
+Installed-Size: 77348
+Maintainer: @termux
+Version: 2.0.1-3
+Homepage: https://duckdb.org/
+Depends: libc++, openssl
+Description: An in-process SQL OLAP database management system
+Filename: ./libduckdb_2.0.1-3_aarch64.deb
+Size: 13904280
+MD5sum: e68e9a3b625533e556d1e840ae2de9ea
+SHA1: 092a4e8d7da911fa627f141615d62d256f45e315
+SHA256: 6142d6b0f80d6a09aca9035cf2230b62d8a0f28212d03af327137e0157084265
 
 Package: libgcrypt-static
 Architecture: aarch64
