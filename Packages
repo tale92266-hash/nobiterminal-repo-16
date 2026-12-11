@@ -864,6 +864,20 @@ MD5sum: 532fc050c95f132d4f4bee0077bd77d3
 SHA1: e5855ffb7c0926db0847178f5a126ff2b49423a1
 SHA256: 63efd05df4277c812a92fe748213e3e194489063cc7afadcd90f5c05ebabd33f
 
+Package: nginx
+Architecture: aarch64
+Installed-Size: 1632
+Maintainer: @termux
+Version: 1.31.11-1
+Homepage: https://www.nginx.org
+Depends: libandroid-glob, libcrypt, pcre2, openssl, zlib
+Description: Lightweight HTTP server
+Filename: ./nginx_1.31.11-1_aarch64.deb
+Size: 453304
+MD5sum: 6bed60abefff50a82eb720a8425d9d75
+SHA1: 09786d7049cec74610e7137df1c64537efe231d9
+SHA256: 8b53306a49120f1e1513d1a0682becfa22e5cc3fa65a2ee8ffb8d96449c0a005
+
 Package: pyunbound
 Architecture: aarch64
 Installed-Size: 24
