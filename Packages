@@ -335,6 +335,35 @@ MD5sum: 1918239b3e1afe5cdfac3f44556e659c
 SHA1: e841debb1f86cf83ae194fde687f617bb1318c3f
 SHA256: 0f0b3dc6e8f87fdbef51c6feb3011f51bcdc592cb62326a37a2690a8cbeb13e6
 
+Package: golang-doc
+Architecture: all
+Installed-Size: 480
+Maintainer: @termux
+Version: 3:1.27.5-1
+Homepage: https://go.dev/
+Depends: golang (= 3:1.27.5-1)
+Description: Go programming language - documentation
+Filename: ./golang-doc_3:1.27.5-1_all.deb
+Size: 95108
+MD5sum: 46ec205a86296134e4bf17b6e780d2fd
+SHA1: 430308b776225456fe4adbd56257785761282959
+SHA256: fcb82448ecd2f51ff6995a49ba439ab7caca2aa555818e1eface03c1632c1012
+
+Package: golang
+Architecture: aarch64
+Installed-Size: 224272
+Maintainer: @termux
+Version: 3:1.27.5-1
+Homepage: https://go.dev/
+Depends: clang
+Recommends: resolv-conf
+Description: Go programming language compiler
+Filename: ./golang_3:1.27.5-1_aarch64.deb
+Size: 38238736
+MD5sum: 96628222e153a8103c659d8d4d747eb3
+SHA1: 3c76227cbc6045803749f8a6aefc0db0ed291aed
+SHA256: 7e76608760548343b26f1c73d7f701000691b1cdd5ee359d81618bf63d1a6b8d
+
 Package: goreleaser
 Architecture: aarch64
 Installed-Size: 95724
