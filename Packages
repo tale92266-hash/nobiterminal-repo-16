@@ -657,6 +657,20 @@ MD5sum: 707151377edc1d48945b17731078cd78
 SHA1: 36c5c062e26e51a13196d197809f5ad6762d6ad2
 SHA256: ee1ceed832c040361554363877f6a9a139ae60a7b0c6cfc55d5c2618de9911db
 
+Package: librist
+Architecture: aarch64
+Installed-Size: 708
+Maintainer: @termux
+Version: 0.2.21-1
+Homepage: https://code.videolan.org/rist/librist
+Depends: cjson, libmicrohttpd, liblz4, mbedtls
+Description: Library to add the RIST protocol to applications
+Filename: ./librist_0.2.21-1_aarch64.deb
+Size: 154956
+MD5sum: 44f565f3a4c7a1af6bddbf14cf26cfcf
+SHA1: cca98b94a7a1b3d24ded8313d9ac0ebf3864a445
+SHA256: 1613073ed9c9dafd8517efce654b403e92e5f34f696ef524ec72250f084d6c08
+
 Package: libunbound-static
 Architecture: aarch64
 Installed-Size: 2104
