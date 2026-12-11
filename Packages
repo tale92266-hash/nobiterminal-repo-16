@@ -657,6 +657,36 @@ MD5sum: 707151377edc1d48945b17731078cd78
 SHA1: 36c5c062e26e51a13196d197809f5ad6762d6ad2
 SHA256: ee1ceed832c040361554363877f6a9a139ae60a7b0c6cfc55d5c2618de9911db
 
+Package: libunbound-static
+Architecture: aarch64
+Installed-Size: 2104
+Maintainer: @termux
+Version: 1.26.3-1
+Homepage: https://unbound.net/
+Depends: libunbound (= 1.26.3-1)
+Description: Static libraries for libunbound
+Filename: ./libunbound-static_1.26.3-1_aarch64.deb
+Size: 467312
+MD5sum: fc0538cd331d875fb3d537638dbd0a1b
+SHA1: 530827d7ab3988d90d39030112c56f66dc300a6c
+SHA256: 4dcc39ddababe0aca96ba15dc15d45bd76ccee1a5424fa15aa486c4af85a54a0
+
+Package: libunbound
+Architecture: aarch64
+Installed-Size: 1264
+Maintainer: @termux
+Version: 1.26.3-1
+Homepage: https://unbound.net/
+Breaks: unbound (<< 1.17.1-1)
+Depends: libevent, libnghttp2, libngtcp2, openssl, resolv-conf
+Replaces: unbound (<< 1.17.1-1)
+Description: A validating, recursive, caching DNS resolver
+Filename: ./libunbound_1.26.3-1_aarch64.deb
+Size: 388132
+MD5sum: bcab147c61de4337d3f73f73a36cc1ad
+SHA1: d9dcc1fb4da75152e465a7e1b0ea4cd63ab97e33
+SHA256: f93cae1a11ce99a0ae06390d1fd0180f1742efc2d71266086e3314402024af4a
+
 Package: maintainerr
 Architecture: aarch64
 Installed-Size: 191980
@@ -670,6 +700,21 @@ Size: 17818016
 MD5sum: f8344017b64e80eb07e2f4aca85cc6be
 SHA1: 2fdcba8a18f308bcd7e5b5ca763192dce7edde38
 SHA256: 71b65ba1e430f5c71cc4f966b516049a0f89319565fcc489c8b44dc5e3911960
+
+Package: pyunbound
+Architecture: aarch64
+Installed-Size: 24
+Maintainer: @termux
+Version: 1.26.3-1
+Homepage: https://unbound.net/
+Depends: python, libunbound (= 1.26.3-1)
+Conflicts: unbound (<< 1.15.0-1)
+Description: Python bindings for Unbound
+Filename: ./pyunbound_1.26.3-1_aarch64.deb
+Size: 792
+MD5sum: bd78651b5e28b636b773d57c25f6f3c4
+SHA1: 26ee6bb2d27b9f5c9df5c234250528af54969bcf
+SHA256: 31054464d0b2bb4ce37af460fcbc3a25934dade1b515db0193baa5a67e722d70
 
 Package: rolldown
 Architecture: aarch64
@@ -700,3 +745,17 @@ Size: 186000
 MD5sum: c620075c23ec327397b8029907add695
 SHA1: fd1a8853b22402c3bd1c4fadbe4da1a6896655b2
 SHA256: be1eea6f5129c05dd6586d4e6ba577bea07c3135c7c25600b3b9e189763de833
+
+Package: unbound
+Architecture: aarch64
+Installed-Size: 3528
+Maintainer: @termux
+Version: 1.26.3-1
+Homepage: https://unbound.net/
+Depends: libexpat, libunbound (= 1.26.3-1)
+Description: Unbound command-line tools
+Filename: ./unbound_1.26.3-1_aarch64.deb
+Size: 659904
+MD5sum: 545b240d7892d46010b2603b3a323a27
+SHA1: 5180b5d5d643cd780962a9b42af6dc678dcc8ac4
+SHA256: 9844049b4516d5407b8c957d8575fab7d2ceb55064b08f868e9d6344f43dbe91
