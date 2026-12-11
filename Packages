@@ -364,6 +364,19 @@ MD5sum: 96628222e153a8103c659d8d4d747eb3
 SHA1: 3c76227cbc6045803749f8a6aefc0db0ed291aed
 SHA256: 7e76608760548343b26f1c73d7f701000691b1cdd5ee359d81618bf63d1a6b8d
 
+Package: golangci-lint
+Architecture: aarch64
+Installed-Size: 44676
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.16.0-1
+Homepage: https://golangci-lint.run/
+Description: Fast linters runner for Go, aggregating many Go linters into one tool
+Filename: ./golangci-lint_2.16.0-1_aarch64.deb
+Size: 10538480
+MD5sum: 5cdc8071a8de9d8fa752c2d2b90e940c
+SHA1: 897d2b4d82b297bb29459ee2b3fbc26eaf345051
+SHA256: 02c11da799aa4540839bba836935e39a3a516a76eecb351ba6d8ba754f211852
+
 Package: goreleaser
 Architecture: aarch64
 Installed-Size: 95724
