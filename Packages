@@ -880,6 +880,20 @@ MD5sum: f7ba67eb88e9b5db83ab2a104ffecf99
 SHA1: e2ed401959a7a0c9bdc784bfc8eedb8c90361f5d
 SHA256: 465d6abb0f12e1733b792ae4420e6630ae9ed86a41f476dbbcfa7f0881cf6036
 
+Package: mpd
+Architecture: aarch64
+Installed-Size: 7820
+Maintainer: @termux
+Version: 0.25.2-1
+Homepage: https://www.musicpd.org
+Depends: libchromaprint, dbus, ffmpeg, game-music-emu, libao, libbz2, libc++, libcurl, libexpat, libflac, libicu, libid3tag, libmad, libmp3lame, libmodplug, libmpdclient, libnfs, libogg, libopenmpt, libopus, libsamplerate, libsndfile, libsoxr, libsqlite, libvorbis, libwavpack, libmpg123, openal-soft, pcre2, pulseaudio, yajl, zlib, fmt
+Description: Music player daemon
+Filename: ./mpd_0.25.2-1_aarch64.deb
+Size: 2830060
+MD5sum: 44ebe1a917969acfd6c575de6b12abf3
+SHA1: 352e20ea2358ba79700c28b771ffc06a1ad2144b
+SHA256: ab2c5d1e1549c76242f38eb58f557bb303bf10f53a2f73f277917d9a3649972d
+
 Package: mruby-static
 Architecture: aarch64
 Installed-Size: 4140
