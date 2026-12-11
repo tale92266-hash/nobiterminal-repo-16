@@ -969,6 +969,20 @@ MD5sum: 0516d3e242d064b1984dab23f0b83df1
 SHA1: a4dc6093c8ce7bba2fceff99ab73ffe4a24df928
 SHA256: cc0874d2a25a6842a019e680e58ac5a7795a1a04b46ebc5b77c9cb7f4e9e0819
 
+Package: python-ruff
+Architecture: aarch64
+Installed-Size: 512
+Maintainer: @termux
+Version: 0.17.7-1
+Homepage: https://github.com/charliermarsh/ruff
+Depends: python, python-pip, ruff (= 0.17.7-1)
+Description: An extremely fast Python linter, written in Rust (Python bindings)
+Filename: ./python-ruff_0.17.7-1_aarch64.deb
+Size: 48556
+MD5sum: 194a18f453c2cf33be177f852e4f91be
+SHA1: aa348e39f5c0ae520415b2d65cab77b249b12d8b
+SHA256: 9874c8edca0a22cd8e3e0463ccf47f3db22b38f37fca3a3ba88aaeff4617870d
+
 Package: pyunbound
 Architecture: aarch64
 Installed-Size: 24
@@ -1037,6 +1051,19 @@ Size: 27497348
 MD5sum: e8f939e5e53aa7b35632a43340576700
 SHA1: f517d5dcd5125e6f06eae3aea11c47b6683cf46a
 SHA256: 187f8dc629883a8f1e34e228ea40eebe6d8cbef95722e8aebcea545e08ea2901
+
+Package: ruff
+Architecture: aarch64
+Installed-Size: 21344
+Maintainer: @termux
+Version: 0.17.7-1
+Homepage: https://github.com/charliermarsh/ruff
+Description: An extremely fast Python linter, written in Rust
+Filename: ./ruff_0.17.7-1_aarch64.deb
+Size: 6204112
+MD5sum: acd41397ba8333fbf11320a9b1827296
+SHA1: 82817b869c50d9e2fb56b6ceeba6630f6f7b17a6
+SHA256: b77a31d8bc8429125770a9a9099175ef0cdf373d8cf5cc6a124a056f459cd522
 
 Package: scdaemon
 Architecture: aarch64
