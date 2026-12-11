@@ -909,6 +909,21 @@ MD5sum: 16de3b34947828c0c92e66466c31e35c
 SHA1: 3ef838f49b8f70d571d97ceba015aa3a95382acc
 SHA256: 40110a2d187bf4b7f48e39bf55a45e6dc49c0a28cdeb3fc3dd70e07c4eeffdeb
 
+Package: pgadmin4
+Architecture: all
+Installed-Size: 94584
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 9.20-1
+Homepage: https://www.pgadmin.org
+Depends: libpq, python, python-bcrypt, python-brotli, python-cryptography, python-greenlet, python-pillow, python-pip, python-psutil, python-pynacl
+Recommends: postgresql
+Description: Feature-rich web-based administration and development platform for PostgreSQL
+Filename: ./pgadmin4_9.20-1_all.deb
+Size: 8942780
+MD5sum: 8e380bf437e54e9cd0b62d9b45f9fa2a
+SHA1: ba63dbfe2a991b782b2f4f488659439f39296eb3
+SHA256: 6ff60ec4f31b446580d3e57dd9e9a89e314c0606bfb4278f82473557f4466890
+
 Package: pgroonga
 Architecture: aarch64
 Installed-Size: 1564
