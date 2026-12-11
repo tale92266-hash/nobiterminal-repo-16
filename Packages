@@ -277,6 +277,21 @@ MD5sum: be18d9f2a2989eb459dbf8208007019e
 SHA1: c2709fc9aadd3510a51cdf780c5afa660a0eb131
 SHA256: 4a8642328b4bf21bdd732f453e0d400ac64aa255a92728026f7e8bd86ad5e0af
 
+Package: gn
+Architecture: aarch64
+Installed-Size: 2400
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 20261022-1
+Homepage: https://gn.googlesource.com/gn
+Depends: libc++
+Recommends: ninja
+Description: Meta-build system that generates build files for Ninja
+Filename: ./gn_20261022-1_aarch64.deb
+Size: 686932
+MD5sum: 790fc6bf442241106f552e5f85c135a1
+SHA1: bee2a721bbb3148906855e6a936fcb49f60aa1a1
+SHA256: 84659e96586bb3c1c10b10e3aaa28e1b357eede0c6b4466bcbad4738d3fe4a1b
+
 Package: goimports
 Architecture: aarch64
 Installed-Size: 7368
