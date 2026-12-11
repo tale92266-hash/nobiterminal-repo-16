@@ -909,6 +909,20 @@ MD5sum: 16de3b34947828c0c92e66466c31e35c
 SHA1: 3ef838f49b8f70d571d97ceba015aa3a95382acc
 SHA256: 40110a2d187bf4b7f48e39bf55a45e6dc49c0a28cdeb3fc3dd70e07c4eeffdeb
 
+Package: pgroonga
+Architecture: aarch64
+Installed-Size: 1564
+Maintainer: @termux
+Version: 4.1.1-1
+Homepage: https://github.com/pgroonga/pgroonga
+Depends: groonga, libmsgpack, xxhash
+Description: A PostgreSQL extension to use Groonga as index
+Filename: ./pgroonga_4.1.1-1_aarch64.deb
+Size: 149420
+MD5sum: 6198fa3520d2e8d8d6cefeb4653e3597
+SHA1: 14e61e8bfbb8b747f965d98e612cafeacb211644
+SHA256: 9701be8f5b67f0a8366d0774849abc9c65de1fb99ab321364b17db438da0548c
+
 Package: pyunbound
 Architecture: aarch64
 Installed-Size: 24
