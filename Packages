@@ -471,6 +471,20 @@ MD5sum: 2b60fcd0695ee1060a6b5a39727cc4ed
 SHA1: 709526f80c4986fecac070b190dcf22f643afec2
 SHA256: 63fe6460b98a6414b5b0b1ac059d0853a890d5324abdd4834862af9a008c8bcd
 
+Package: knot-utils
+Architecture: aarch64
+Installed-Size: 524
+Maintainer: @termux
+Version: 3.6.3-1
+Homepage: https://www.knot-dns.cz/
+Depends: libedit, libidn2, libnghttp2, resolv-conf, libknot (= 3.6.3-1)
+Description: Knot DNS utilities
+Filename: ./knot-utils_3.6.3-1_aarch64.deb
+Size: 100712
+MD5sum: 769fc0d4599b7063764e008609a52fdd
+SHA1: 27ee3e310c38b302a9074eaf0b3d5a6dc024cb09
+SHA256: 2ed180d2568043258204750aa61d060becdac899952335489582b64800a1a8cf
+
 Package: kubectl
 Architecture: aarch64
 Installed-Size: 61288
@@ -586,6 +600,34 @@ Size: 398128
 MD5sum: 92c504bb14dd25c34616b1fb6292ed21
 SHA1: 43ba28ddc8a16b7c94d71b3b306d440ddb9c0701
 SHA256: 19c18ef451b623258f186c733cc8ec5baa5c69f72567392bb31b1066f7f21b5a
+
+Package: libknot-static
+Architecture: aarch64
+Installed-Size: 1092
+Maintainer: @termux
+Version: 3.6.3-1
+Homepage: https://www.knot-dns.cz/
+Depends: libknot (= 3.6.3-1)
+Description: Static libraries for libknot
+Filename: ./libknot-static_3.6.3-1_aarch64.deb
+Size: 279460
+MD5sum: 7d099bddeac2103e3f26e6f5f374dbcd
+SHA1: 42d8cca3430785c00ccb29bac7084143c25fe58e
+SHA256: aeecb0da6dd5dad3338f5125b3b59d28a845d8636d53a08b81d00cd50eea954d
+
+Package: libknot
+Architecture: aarch64
+Installed-Size: 1204
+Maintainer: @termux
+Version: 3.6.3-1
+Homepage: https://www.knot-dns.cz/
+Depends: libgnutls, liblmdb
+Description: Knot DNS libraries
+Filename: ./libknot_3.6.3-1_aarch64.deb
+Size: 293756
+MD5sum: df0351185e2f42e1d0a52a751158984c
+SHA1: bc2b0822cdde5ea179ffbc6f0a6964ab22d949d3
+SHA256: 091bf86ec1aeb2df16c0b42248656119334a1ea18f8bb2b4c15f1a96e9895b08
 
 Package: maintainerr
 Architecture: aarch64
