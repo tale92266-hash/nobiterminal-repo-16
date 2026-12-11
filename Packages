@@ -498,6 +498,20 @@ MD5sum: 12d0b507a101c7f2cd7148e07cbeef62
 SHA1: a20716a66470d2003cb7ff9c6992c820e492076e
 SHA256: aa55265a85e301f9efc890dacf915805e902f4ba2f6b6ae504875a668b3224c4
 
+Package: lame
+Architecture: aarch64
+Installed-Size: 584
+Maintainer: @termux
+Version: 4.1-1
+Homepage: https://lame.sourceforge.io/
+Depends: ncurses, libmp3lame (= 4.1-1)
+Description: High quality MPEG Audio Layer III (MP3) encoder - frontend
+Filename: ./lame_4.1-1_aarch64.deb
+Size: 133428
+MD5sum: fe4b8f94b42c6bc0f94c223e44889f37
+SHA1: ecfd3ec77dde583f05d2f3d4146b85cae89e2eb5
+SHA256: 0f15fba4fcaa868b73b910bdf779e760b27542d161cf720b05bdf3b11c1846d1
+
 Package: lego
 Architecture: aarch64
 Installed-Size: 72276
@@ -628,6 +642,36 @@ Size: 293756
 MD5sum: df0351185e2f42e1d0a52a751158984c
 SHA1: bc2b0822cdde5ea179ffbc6f0a6964ab22d949d3
 SHA256: 091bf86ec1aeb2df16c0b42248656119334a1ea18f8bb2b4c15f1a96e9895b08
+
+Package: libmp3lame-static
+Architecture: aarch64
+Installed-Size: 356
+Maintainer: @termux
+Version: 4.1-1
+Homepage: https://lame.sourceforge.io/
+Depends: libmp3lame (= 4.1-1)
+Description: Static libraries for libmp3lame
+Filename: ./libmp3lame-static_4.1-1_aarch64.deb
+Size: 102220
+MD5sum: 6285014b837b3011ade7782498fbab83
+SHA1: ce2af143131add5bf99057eaf19737244fb4f223
+SHA256: c22514efb4cc252e2096c4cd13c4be88c5cba73d81621a2887009dbf11c6ee59
+
+Package: libmp3lame
+Architecture: aarch64
+Installed-Size: 316
+Maintainer: @termux
+Version: 4.1-1
+Homepage: https://lame.sourceforge.io/
+Breaks: libmp3lame-dev
+Depends: libiconv, libmpg123
+Replaces: libmp3lame-dev
+Description: High quality MPEG Audio Layer III (MP3) encoder
+Filename: ./libmp3lame_4.1-1_aarch64.deb
+Size: 101836
+MD5sum: 9bb890e0d25dbbcc8936e99389306231
+SHA1: 7d2129162878e2f2d554803051abc79149938c50
+SHA256: d55c2f81189f97a19760677284d1382d547145cf570b3d3750b977b1a4bd7ca4
 
 Package: liborcus-static
 Architecture: aarch64
