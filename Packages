@@ -1,3 +1,45 @@
+Package: faust-static
+Architecture: aarch64
+Installed-Size: 42368
+Maintainer: @termux
+Version: 2.95.5-1
+Homepage: https://github.com/grame-cncm/faust
+Depends: faust (= 2.95.5-1)
+Description: Static libraries for faust
+Filename: ./faust-static_2.95.5-1_aarch64.deb
+Size: 5162744
+MD5sum: f704f23d612ac84dc4976ad5b06b0c0d
+SHA1: 4f791a6c48d0f3ed2ebcc8504f17b0cad3f51765
+SHA256: 3317a6f15744d63e915bd4a3abc226f7b6606a09f051c043fb324a174aa307c1
+
+Package: faust
+Architecture: aarch64
+Installed-Size: 69480
+Maintainer: @termux
+Version: 2.95.5-1
+Homepage: https://github.com/grame-cncm/faust
+Depends: libc++
+Description: A functional programming language for signal processing and sound synthesis
+Filename: ./faust_2.95.5-1_aarch64.deb
+Size: 26584324
+MD5sum: 4d1577c7c492b9e1c8d27853e2cb3690
+SHA1: 64d1018fa59b6f9e367220b1b972a31f80ff4cf3
+SHA256: 804ccd174168f9694d84b6d37f362b053f2e08595192173a90fde02244ba9bb2
+
+Package: faustlibraries
+Architecture: all
+Installed-Size: 3088
+Maintainer: @termux
+Version: 2.95.5-1
+Homepage: https://github.com/grame-cncm/faust
+Depends: faust
+Description: Faust DSP libraries
+Filename: ./faustlibraries_2.95.5-1_all.deb
+Size: 549268
+MD5sum: 6b422c7bd7d7757542d0b481cf477498
+SHA1: 3e9a237c7255edf1da041f636134c5d3ad03504c
+SHA256: d86b90ce4f50a2a21af8c06b4906104992a99a576d3c820f1093de488e53e1bb
+
 Package: flyctl
 Architecture: aarch64
 Installed-Size: 84296
