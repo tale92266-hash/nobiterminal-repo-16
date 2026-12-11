@@ -529,6 +529,36 @@ MD5sum: 4448594c3f28290777becc54e650edf8
 SHA1: d34c5c47986eee1b85e87333f9274099f62d560f
 SHA256: feb732a94c024f61bc9f48a6a87ba39b261def7373d4c7e7896628b77736c485
 
+Package: libgcrypt-static
+Architecture: aarch64
+Installed-Size: 1892
+Maintainer: @termux
+Version: 1.12.5-1
+Homepage: https://www.gnu.org/software/libgcrypt/
+Depends: libgcrypt (= 1.12.5-1)
+Description: Static libraries for libgcrypt
+Filename: ./libgcrypt-static_1.12.5-1_aarch64.deb
+Size: 484668
+MD5sum: 9922835c3dde2405167878162fa74238
+SHA1: 99afee8df8deb38ca30c5ef68253c0a8acc3dafc
+SHA256: 8265f0e388fbdee5e84895a4e97e38accc1b56413f0eb6da1e5c5b2655dcb580
+
+Package: libgcrypt
+Architecture: aarch64
+Installed-Size: 1700
+Maintainer: @termux
+Version: 1.12.5-1
+Homepage: https://www.gnu.org/software/libgcrypt/
+Breaks: libgcrypt-dev
+Depends: libgpg-error
+Replaces: libgcrypt-dev
+Description: General purpose cryptographic library based on the code from GnuPG
+Filename: ./libgcrypt_1.12.5-1_aarch64.deb
+Size: 514932
+MD5sum: 80bbe654c810eb540c197007f6fd87f8
+SHA1: 8878d57a4eebb5f8a25ff628171688c13549f825
+SHA256: 52c54233016a50afc51260f4b2e7483901534e657517e931a52ca816ba0182e8
+
 Package: maintainerr
 Architecture: aarch64
 Installed-Size: 191980
