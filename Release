@@ -1,0 +1,17 @@
+Origin: NobiTerminal
+Label: NobiTerminal
+Suite: stable
+Codename: stable
+Date: Fri, 11 Dec 2026 00:24:25 GMT
+Architectures: aarch64 all
+Components: main
+Description: NobiTerminal custom-built packages for the com.nobiterminal prefix
+MD5Sum:
+ 42152d995bef85a35c7f73956b0c18e8              463 Packages
+ 841a378a20fb64ba5b3c67f21032be19              345 Packages.gz
+SHA1:
+ a346a5a943edae60113c21ed18acc748b8521cc3              463 Packages
+ 3cb6b829f760fa66c1510b416de6f1f384a1e19e              345 Packages.gz
+SHA256:
+ 0b374bf24695f567843318bba9ebe58e5c1d142d3beb2e7d1f2014cc167f3c09              463 Packages
+ fb2baefb9386daec62197e65107bbefacfcd53631559db08d031f9ae8c504b29              345 Packages.gz
