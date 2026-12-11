@@ -938,6 +938,21 @@ MD5sum: 6198fa3520d2e8d8d6cefeb4653e3597
 SHA1: 14e61e8bfbb8b747f965d98e612cafeacb211644
 SHA256: 9701be8f5b67f0a8366d0774849abc9c65de1fb99ab321364b17db438da0548c
 
+Package: proot
+Architecture: aarch64
+Installed-Size: 388
+Maintainer: Michal Bednarski @michalbednarski
+Version: 5.1.107.105-1
+Homepage: https://proot-me.github.io/
+Depends: libandroid-shmem, libtalloc
+Suggests: proot-distro
+Description: Emulate chroot, bind mount and binfmt_misc for non-root users
+Filename: ./proot_5.1.107.105-1_aarch64.deb
+Size: 116124
+MD5sum: d0401350756b561a109de48b348ff8b3
+SHA1: e566f001aac116e95069081a56a4e1979da10eaf
+SHA256: d50d7068e4a8126a6a1b2bfbc2a680f1033ad3365ddf726c2b0cedba0abda5ba
+
 Package: pyunbound
 Architecture: aarch64
 Installed-Size: 24
