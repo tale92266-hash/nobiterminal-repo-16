@@ -882,6 +882,20 @@ MD5sum: f8344017b64e80eb07e2f4aca85cc6be
 SHA1: 2fdcba8a18f308bcd7e5b5ca763192dce7edde38
 SHA256: 71b65ba1e430f5c71cc4f966b516049a0f89319565fcc489c8b44dc5e3911960
 
+Package: maven
+Architecture: aarch64
+Installed-Size: 11396
+Maintainer: @termux
+Version: 3.10.3-1
+Homepage: https://maven.apache.org/
+Depends: openjdk-21
+Description: A Java software project management and comprehension tool
+Filename: ./maven_3.10.3-1_aarch64.deb
+Size: 9707516
+MD5sum: 050c108dd09c465ca78991aa71b30bfa
+SHA1: f277ecb5001ad166b4c0185e0df9363408e00bbe
+SHA256: 7178d0b583fb2552d80511550bb7a313329581710a936f7b901beb2d798a35d1
+
 Package: megacmd
 Architecture: aarch64
 Installed-Size: 10752
