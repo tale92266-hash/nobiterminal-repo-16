@@ -456,6 +456,19 @@ MD5sum: 2b60fcd0695ee1060a6b5a39727cc4ed
 SHA1: 709526f80c4986fecac070b190dcf22f643afec2
 SHA256: 63fe6460b98a6414b5b0b1ac059d0853a890d5324abdd4834862af9a008c8bcd
 
+Package: kubectl
+Architecture: aarch64
+Installed-Size: 61288
+Maintainer: @termux
+Version: 1.37.4-1
+Homepage: https://kubernetes.io/
+Description: Kubernetes.io client binary
+Filename: ./kubectl_1.37.4-1_aarch64.deb
+Size: 10835748
+MD5sum: 12d0b507a101c7f2cd7148e07cbeef62
+SHA1: a20716a66470d2003cb7ff9c6992c820e492076e
+SHA256: aa55265a85e301f9efc890dacf915805e902f4ba2f6b6ae504875a668b3224c4
+
 Package: maintainerr
 Architecture: aarch64
 Installed-Size: 191980
