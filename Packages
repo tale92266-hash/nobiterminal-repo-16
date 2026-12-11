@@ -1122,3 +1122,34 @@ Size: 659904
 MD5sum: 545b240d7892d46010b2603b3a323a27
 SHA1: 5180b5d5d643cd780962a9b42af6dc678dcc8ac4
 SHA256: 9844049b4516d5407b8c957d8575fab7d2ceb55064b08f868e9d6344f43dbe91
+
+Package: valkey-static
+Architecture: aarch64
+Installed-Size: 588
+Maintainer: @termux
+Version: 9.2.2-1
+Homepage: https://valkey.io/
+Depends: valkey (= 9.2.2-1)
+Description: Static libraries for valkey
+Filename: ./valkey-static_9.2.2-1_aarch64.deb
+Size: 84000
+MD5sum: 8b626a388be6110daf3ce5684c6c0428
+SHA1: 8989549dd44029b3e5ae82e33b43b42a523951cf
+SHA256: 1bf413a95c539774c0756d363ebd9a4a255d53b84a7854a8f04dce86542f8dcf
+
+Package: valkey
+Architecture: aarch64
+Installed-Size: 5096
+Maintainer: @termux
+Version: 9.2.2-1
+Homepage: https://valkey.io/
+Breaks: redis
+Depends: libandroid-execinfo, libandroid-glob
+Conflicts: redis
+Provides: redis
+Description: In-memory data structure store used as a database, cache and message broker
+Filename: ./valkey_9.2.2-1_aarch64.deb
+Size: 1315468
+MD5sum: d5f64c3f44301b4a34ce78111c49f35a
+SHA1: d837abfaf36668b8fecab7f0505cbc8ab2c65cfa
+SHA256: aa044734af01ff69a3a7ec505e053259e8c4f4cbf7e8acef96115ac60941344d
