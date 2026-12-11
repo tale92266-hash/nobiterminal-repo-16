@@ -697,6 +697,33 @@ MD5sum: df0351185e2f42e1d0a52a751158984c
 SHA1: bc2b0822cdde5ea179ffbc6f0a6964ab22d949d3
 SHA256: 091bf86ec1aeb2df16c0b42248656119334a1ea18f8bb2b4c15f1a96e9895b08
 
+Package: libmd-static
+Architecture: aarch64
+Installed-Size: 128
+Maintainer: @termux
+Version: 1.3.0-1
+Homepage: https://www.hadrons.org/software/libmd/
+Depends: libmd (= 1.3.0-1)
+Description: Static libraries for libmd
+Filename: ./libmd-static_1.3.0-1_aarch64.deb
+Size: 22768
+MD5sum: 1938784aefe717150176c9b89ef8c1ce
+SHA1: 799b24d85bbc3a2991306fa332fab22d0343631a
+SHA256: a21796e8cc2bb8224ad1206c77b44e44cddda0d187573873a4c58721bee57625
+
+Package: libmd
+Architecture: aarch64
+Installed-Size: 220
+Maintainer: @termux
+Version: 1.3.0-1
+Homepage: https://www.hadrons.org/software/libmd/
+Description: Message Digest functions from BSD systems
+Filename: ./libmd_1.3.0-1_aarch64.deb
+Size: 50788
+MD5sum: e1bf9ce886f5d7ecac292064cd2cd789
+SHA1: 3998196ea0185c840a3b4c1b7ea20449fe7bd926
+SHA256: 2a20951828dc763e10a9d340c67c01b6554b20b5f31865fb77e6350733dc0f1e
+
 Package: libmp3lame-static
 Architecture: aarch64
 Installed-Size: 356
