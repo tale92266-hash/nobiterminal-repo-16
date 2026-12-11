@@ -787,6 +787,20 @@ MD5sum: f8344017b64e80eb07e2f4aca85cc6be
 SHA1: 2fdcba8a18f308bcd7e5b5ca763192dce7edde38
 SHA256: 71b65ba1e430f5c71cc4f966b516049a0f89319565fcc489c8b44dc5e3911960
 
+Package: megacmd
+Architecture: aarch64
+Installed-Size: 10752
+Maintainer: @termux
+Version: 2.8.1-1
+Homepage: https://mega.io/
+Depends: c-ares, cryptopp, dbus, ffmpeg, freeimage, libandroid-glob, libc++, libcurl, libicu, libsodium, libsqlite, libuv, mediainfo, openssl, pcre2, readline, zlib
+Description: Provides non UI access to MEGA services
+Filename: ./megacmd_2.8.1-1_aarch64.deb
+Size: 2841144
+MD5sum: ed7af28f73066ca6895711ce471d8c69
+SHA1: 4722e4ef388ed1e5a892c8ebaf4dc139bc0296ef
+SHA256: 6b5f4167114149e5e9e01b0bb3847996f007654ef3639f1a4e1338a9d13296cb
+
 Package: mesa-dev
 Architecture: all
 Installed-Size: 168
