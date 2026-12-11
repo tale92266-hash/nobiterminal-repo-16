@@ -109,6 +109,19 @@ MD5sum: 83d535cba237637a2ce70d241b79aef3
 SHA1: db2cba88e4b767dcfa2b7703e5a9d87a8b966f35
 SHA256: f1172d159029e896b18ed4db64c34c37888dbd391317eaff5b10cb87f8028cfe
 
+Package: doctl
+Architecture: aarch64
+Installed-Size: 40012
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.17.0-1
+Homepage: https://github.com/digitalocean/doctl
+Description: The official command line interface for the DigitalOcean API
+Filename: ./doctl_2.17.0-1_aarch64.deb
+Size: 9235088
+MD5sum: f28df1abd0c7d85f6f07853498bbc55d
+SHA1: 7a684459e85003e7cd8a501b7fc4bc73601d5017
+SHA256: 7bff93999437d60d515ea73aa9f3e84f6591ff8a9961742bc1a337ef4be4c38e
+
 Package: dos2unix
 Architecture: aarch64
 Installed-Size: 356
