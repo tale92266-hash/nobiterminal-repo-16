@@ -25,6 +25,20 @@ MD5sum: 86ce890a615970463f41295dd6d3422e
 SHA1: 1ce4a0a9576ed4ebf965cc85b343fae6d51584e6
 SHA256: 50cc3fbceb25373191a240d8055b6172f3f4a86b283d11c05552ef2d97d971ef
 
+Package: erlang-doc
+Architecture: all
+Installed-Size: 122288
+Maintainer: @termux
+Version: 29.2-1
+Homepage: https://www.erlang.org/
+Depends: erlang (= 29.2-1)
+Description: Erlang HTML documentation
+Filename: ./erlang-doc_29.2-1_all.deb
+Size: 19464524
+MD5sum: 65a60ba5a777da4a7689335242f48d40
+SHA1: f321fe9cd502ff40670097486279abea2acdd3aa
+SHA256: 7679f8019b6fe5239590aef826d176ec6e9c12d5950f0d94e28299ccf49b73a0
+
 Package: faust-static
 Architecture: aarch64
 Installed-Size: 42368
