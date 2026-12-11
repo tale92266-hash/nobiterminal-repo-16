@@ -1264,3 +1264,16 @@ Size: 2599624
 MD5sum: dfbac428467317cd0a03c0a4f1613498
 SHA1: e17aa0d5acf703e1a81b11bff2961807f67c76f7
 SHA256: 7a052f24ef7c3e49d55262cf86bc4bad5a00ee51efcf76c9430e357d0cb99f94
+
+Package: zrok2
+Architecture: aarch64
+Installed-Size: 104108
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2.0.12-1
+Homepage: https://zrok.io/
+Description: An open source sharing solution built on OpenZiti
+Filename: ./zrok2_2.0.12-1_aarch64.deb
+Size: 22633236
+MD5sum: e0f2edf4f9c320127c7c7c9f37678931
+SHA1: c40cb11c6c17923ee98619aff5fa13981708eda4
+SHA256: 4d2f446bbd201611f2dfd6766a9500da55b9068c6d5d98295c19b627a93a97ab
