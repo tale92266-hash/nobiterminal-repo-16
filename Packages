@@ -597,6 +597,20 @@ MD5sum: 4448594c3f28290777becc54e650edf8
 SHA1: d34c5c47986eee1b85e87333f9274099f62d560f
 SHA256: feb732a94c024f61bc9f48a6a87ba39b261def7373d4c7e7896628b77736c485
 
+Package: libdatachannel
+Architecture: aarch64
+Installed-Size: 2864
+Maintainer: @termux
+Version: 0.24.6-2
+Homepage: https://libdatachannel.org/
+Depends: openssl
+Description: C/C++ WebRTC network library featuring Data Channels, Media Transport, and WebSockets
+Filename: ./libdatachannel_0.24.6-2_aarch64.deb
+Size: 702300
+MD5sum: 2ab4c0b4cd32fedddac67a3081f9b284
+SHA1: dd29bd78768c875b04e1068def12d4de726bd3c3
+SHA256: bf11bada01aa48761225ad1f8bb8a0d6d54a1c16aa70c4d0f5079340636e1c03
+
 Package: libgcrypt-static
 Architecture: aarch64
 Installed-Size: 1892
