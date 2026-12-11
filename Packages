@@ -984,6 +984,19 @@ MD5sum: bd78651b5e28b636b773d57c25f6f3c4
 SHA1: 26ee6bb2d27b9f5c9df5c234250528af54969bcf
 SHA256: 31054464d0b2bb4ce37af460fcbc3a25934dade1b515db0193baa5a67e722d70
 
+Package: railway-cli
+Architecture: aarch64
+Installed-Size: 16716
+Maintainer: @termux
+Version: 5.80.2-1
+Homepage: https://railway.com/
+Description: This is the command line interface for Railway
+Filename: ./railway-cli_5.80.2-1_aarch64.deb
+Size: 6626680
+MD5sum: 0b2a12ef39ad0842a93ca38d90ad9060
+SHA1: de5c8c277f097b5d3696212fd3ad0fe92fa3f59a
+SHA256: 1d824e6a8463853e81aefd81f8ec83059160d03651341d3d5e5401bcb52d8bfd
+
 Package: rclone
 Architecture: aarch64
 Installed-Size: 86640
