@@ -79,6 +79,20 @@ MD5sum: 2b60fcd0695ee1060a6b5a39727cc4ed
 SHA1: 709526f80c4986fecac070b190dcf22f643afec2
 SHA256: 63fe6460b98a6414b5b0b1ac059d0853a890d5324abdd4834862af9a008c8bcd
 
+Package: maintainerr
+Architecture: aarch64
+Installed-Size: 191980
+Maintainer: @termux
+Version: 3.34.0-1
+Homepage: https://github.com/maintainerr/Maintainerr
+Depends: nodejs | nodejs-lts, libvips, libcairo, pango, librsvg, giflib, libpixman, libjpeg-turbo, termux-services
+Description: An automation rule engine for your media server
+Filename: ./maintainerr_3.34.0-1_aarch64.deb
+Size: 17818016
+MD5sum: f8344017b64e80eb07e2f4aca85cc6be
+SHA1: 2fdcba8a18f308bcd7e5b5ca763192dce7edde38
+SHA256: 71b65ba1e430f5c71cc4f966b516049a0f89319565fcc489c8b44dc5e3911960
+
 Package: rolldown
 Architecture: aarch64
 Installed-Size: 177052
