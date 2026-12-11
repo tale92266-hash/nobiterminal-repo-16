@@ -67,6 +67,19 @@ MD5sum: 86ce890a615970463f41295dd6d3422e
 SHA1: 1ce4a0a9576ed4ebf965cc85b343fae6d51584e6
 SHA256: 50cc3fbceb25373191a240d8055b6172f3f4a86b283d11c05552ef2d97d971ef
 
+Package: box2d
+Architecture: aarch64
+Installed-Size: 1160
+Maintainer: @termux
+Version: 3.2.0-2
+Homepage: http://www.box2d.org/
+Description: 2D rigid body simulation library for games
+Filename: ./box2d_3.2.0-2_aarch64.deb
+Size: 235944
+MD5sum: 9ba7eda0dee28ac875ec677220d36291
+SHA1: a9a80ebe900d139be603b11556862761ca6aaec2
+SHA256: bb291d49dcb15e234c3afad51d256fbd3b49d5da41bcb228b059dd24c4ec3fc8
+
 Package: curl
 Architecture: aarch64
 Installed-Size: 428
