@@ -292,6 +292,23 @@ MD5sum: 790fc6bf442241106f552e5f85c135a1
 SHA1: bee2a721bbb3148906855e6a936fcb49f60aa1a1
 SHA256: 84659e96586bb3c1c10b10e3aaa28e1b357eede0c6b4466bcbad4738d3fe4a1b
 
+Package: gnupg
+Architecture: aarch64
+Installed-Size: 5644
+Maintainer: @termux
+Version: 2.5.25-1
+Homepage: https://www.gnupg.org/
+Depends: libassuan, libbz2, libgcrypt, libgnutls, libgpg-error, libksba, libnpth, libsqlite, readline, pinentry, resolv-conf, zlib
+Conflicts: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Replaces: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Suggests: scdaemon
+Description: Implementation of the OpenPGP standard for encrypting and signing data and communication
+Filename: ./gnupg_2.5.25-1_aarch64.deb
+Size: 1439172
+MD5sum: 9ea7a1dd9270ed6e1225c39f9b97d3d0
+SHA1: cbc7cc693c48bb02a2d21350528427dd695778be
+SHA256: 9eec7f1dd1585c4eea3281ae728134f7978ac823aa868197b152b98eb990d220
+
 Package: goimports
 Architecture: aarch64
 Installed-Size: 7368
@@ -317,6 +334,20 @@ Size: 18525764
 MD5sum: 4f45eae4d4f1170947c82e3609cb8266
 SHA1: cf339419416f47cb1761861276e08f519fd53812
 SHA256: e282664a875da77dd96ed4b77d9dc10b337a862ac77a3dc7ef27b5e95ee5ffb2
+
+Package: gpgv
+Architecture: aarch64
+Installed-Size: 528
+Maintainer: @termux
+Version: 2.5.25-1
+Homepage: https://www.gnupg.org/
+Depends: libassuan, libbz2, libgcrypt, libgpg-error, libnpth, zlib
+Description: GNU privacy guard - signature verification tool
+Filename: ./gpgv_2.5.25-1_aarch64.deb
+Size: 197520
+MD5sum: 20e861e032ba69349f163297678d4321
+SHA1: aad5ebffd1a052c7c3bf2960a6c6ae5cf488f753
+SHA256: 35bde71b5897be1f9b31bccfaded072fb288b7c55f21cffe0cc011280feae010
 
 Package: k9s
 Architecture: aarch64
@@ -358,3 +389,19 @@ Size: 26868348
 MD5sum: f550ba802d0ae836cade61c623e4f757
 SHA1: f71bfec11819eb824e80c648467da9f074694736
 SHA256: d4aa4cb8e8ebd52fe5b3340f662e846dd820a321b0d1ef17ca9e65b6bd3a2fe5
+
+Package: scdaemon
+Architecture: aarch64
+Installed-Size: 516
+Maintainer: @termux
+Version: 2.5.25-1
+Homepage: https://www.gnupg.org/
+Depends: libgcrypt, libksba, libgpg-error, libassuan, libnpth, libusb, gnupg (= 2.5.25-1)
+Conflicts: gnupg (<< 2.3.3-2)
+Replaces: gnupg (<< 2.3.3-2)
+Description: Daemon invoked by gpg to manage smartcards
+Filename: ./scdaemon_2.5.25-1_aarch64.deb
+Size: 186000
+MD5sum: c620075c23ec327397b8029907add695
+SHA1: fd1a8853b22402c3bd1c4fadbe4da1a6896655b2
+SHA256: be1eea6f5129c05dd6586d4e6ba577bea07c3135c7c25600b3b9e189763de833
