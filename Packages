@@ -12,6 +12,19 @@ MD5sum: 6a3509f337d5d3052e9cfaa5d3902422
 SHA1: a4c9c3de2fc84696351d6e5dda4a427d3a899489
 SHA256: d1d11584433a044d781c2758d8d8d511ea49ed98114781b6b6c2439003525cce
 
+Package: azure-dev-cli
+Architecture: aarch64
+Installed-Size: 62676
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.40.2-1
+Homepage: https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/
+Description: Developer-centric CLI for creating, provisioning and deploying Azure applications (azd)
+Filename: ./azure-dev-cli_1.40.2-1_aarch64.deb
+Size: 12868616
+MD5sum: 86ce890a615970463f41295dd6d3422e
+SHA1: 1ce4a0a9576ed4ebf965cc85b343fae6d51584e6
+SHA256: 50cc3fbceb25373191a240d8055b6172f3f4a86b283d11c05552ef2d97d971ef
+
 Package: faust-static
 Architecture: aarch64
 Installed-Size: 42368
