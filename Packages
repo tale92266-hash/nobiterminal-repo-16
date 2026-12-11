@@ -629,6 +629,34 @@ MD5sum: df0351185e2f42e1d0a52a751158984c
 SHA1: bc2b0822cdde5ea179ffbc6f0a6964ab22d949d3
 SHA256: 091bf86ec1aeb2df16c0b42248656119334a1ea18f8bb2b4c15f1a96e9895b08
 
+Package: liborcus-static
+Architecture: aarch64
+Installed-Size: 9968
+Maintainer: @termux
+Version: 0.22.0-1
+Homepage: https://gitlab.com/orcus/orcus/
+Depends: liborcus (= 0.22.0-1)
+Description: Static libraries for liborcus
+Filename: ./liborcus-static_0.22.0-1_aarch64.deb
+Size: 990896
+MD5sum: 8164819e8ef92e691950448452c35bc8
+SHA1: 483643bac01e7b83a3597f2379bcaf9e8db74527
+SHA256: 67099fd8bf0c40004600d253fd9f44a54b17783fc3b0a954ce712ae826be90d9
+
+Package: liborcus
+Architecture: aarch64
+Installed-Size: 4716
+Maintainer: @termux
+Version: 0.22.0-1
+Homepage: https://gitlab.com/orcus/orcus/
+Depends: boost, libc++, libixion, zlib
+Description: File import filter library for spreadsheet documents.
+Filename: ./liborcus_0.22.0-1_aarch64.deb
+Size: 811232
+MD5sum: 707151377edc1d48945b17731078cd78
+SHA1: 36c5c062e26e51a13196d197809f5ad6762d6ad2
+SHA256: ee1ceed832c040361554363877f6a9a139ae60a7b0c6cfc55d5c2618de9911db
+
 Package: maintainerr
 Architecture: aarch64
 Installed-Size: 191980
