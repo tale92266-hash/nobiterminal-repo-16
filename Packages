@@ -968,6 +968,19 @@ MD5sum: bd78651b5e28b636b773d57c25f6f3c4
 SHA1: 26ee6bb2d27b9f5c9df5c234250528af54969bcf
 SHA256: 31054464d0b2bb4ce37af460fcbc3a25934dade1b515db0193baa5a67e722d70
 
+Package: rclone
+Architecture: aarch64
+Installed-Size: 86640
+Maintainer: @termux
+Version: 1.76.1-1
+Homepage: https://rclone.org/
+Description: rsync for cloud storage
+Filename: ./rclone_1.76.1-1_aarch64.deb
+Size: 19848180
+MD5sum: 22fa8fedfcf49836d0b71e54bda5ab72
+SHA1: 770c6f06de1370bf736914ea5c9674f2cccaf590
+SHA256: f907098671f0a0b5e37595b2e134187cab0bcf8ce6c269149e65245f3569eb53
+
 Package: rolldown
 Architecture: aarch64
 Installed-Size: 177052
