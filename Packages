@@ -390,6 +390,19 @@ MD5sum: 4f45eae4d4f1170947c82e3609cb8266
 SHA1: cf339419416f47cb1761861276e08f519fd53812
 SHA256: e282664a875da77dd96ed4b77d9dc10b337a862ac77a3dc7ef27b5e95ee5ffb2
 
+Package: goreleaser
+Architecture: aarch64
+Installed-Size: 95708
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.20.6-1
+Homepage: https://goreleaser.com
+Description: Deliver Go binaries as fast and easily as possible
+Filename: ./goreleaser_2.20.6-1_aarch64.deb
+Size: 18522640
+MD5sum: 64b4b8060787357e0b54b7de7c809c0a
+SHA1: 37ae3824f091a5b17aa7257166f9b864c8623803
+SHA256: da5e8dd75eeb9718d4157d18a3965fa517c047412aa2be1dd28814382941f074
+
 Package: govulncheck
 Architecture: aarch64
 Installed-Size: 10872
