@@ -1153,3 +1153,16 @@ Size: 1315468
 MD5sum: d5f64c3f44301b4a34ce78111c49f35a
 SHA1: d837abfaf36668b8fecab7f0505cbc8ab2c65cfa
 SHA256: aa044734af01ff69a3a7ec505e053259e8c4f4cbf7e8acef96115ac60941344d
+
+Package: watchexec
+Architecture: aarch64
+Installed-Size: 8680
+Maintainer: @termux
+Version: 2.9.0-1
+Homepage: https://github.com/watchexec/watchexec
+Description: Executes commands in response to file modifications
+Filename: ./watchexec_2.9.0-1_aarch64.deb
+Size: 2599624
+MD5sum: dfbac428467317cd0a03c0a4f1613498
+SHA1: e17aa0d5acf703e1a81b11bff2961807f67c76f7
+SHA256: 7a052f24ef7c3e49d55262cf86bc4bad5a00ee51efcf76c9430e357d0cb99f94
