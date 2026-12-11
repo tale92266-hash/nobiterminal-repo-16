@@ -864,6 +864,22 @@ MD5sum: 532fc050c95f132d4f4bee0077bd77d3
 SHA1: e5855ffb7c0926db0847178f5a126ff2b49423a1
 SHA256: 63efd05df4277c812a92fe748213e3e194489063cc7afadcd90f5c05ebabd33f
 
+Package: neovim-nightly
+Architecture: aarch64
+Installed-Size: 34004
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.14.0~dev-5+ga130e44f5a-1
+Homepage: https://neovim.io/
+Breaks: neovim
+Depends: libandroid-support, libiconv, libmsgpack, libunibilium, libuv, libvterm (>= 1:0.3-0), lua51-lpeg, luajit, luv, tree-sitter, tree-sitter-parsers, utf8proc
+Conflicts: neovim
+Description: Ambitious Vim-fork focused on extensibility and agility (nvim-nightly)
+Filename: ./neovim-nightly_0.14.0~dev-5+ga130e44f5a-1_aarch64.deb
+Size: 6288424
+MD5sum: 2787d3ccb0e64891de75c178e7d27f18
+SHA1: 08a1a5e571dac99dc512ea6787442947109dec01
+SHA256: c9cdab7031cd423bbfc1253e9f665e32fb2f6c6536896c934c5cb001569644fd
+
 Package: nginx
 Architecture: aarch64
 Installed-Size: 1632
