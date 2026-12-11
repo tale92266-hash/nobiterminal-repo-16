@@ -743,6 +743,99 @@ MD5sum: f8344017b64e80eb07e2f4aca85cc6be
 SHA1: 2fdcba8a18f308bcd7e5b5ca763192dce7edde38
 SHA256: 71b65ba1e430f5c71cc4f966b516049a0f89319565fcc489c8b44dc5e3911960
 
+Package: mesa-dev
+Architecture: all
+Installed-Size: 168
+Maintainer: @termux
+Version: 26.3.2-1
+Homepage: https://www.mesa3d.org
+Depends: libglvnd-dev
+Breaks: mesa (<< 22.3.3-2), ndk-sysroot (<< 25b-3)
+Replaces: mesa (<< 22.3.3-2), ndk-sysroot (<< 25b-3)
+Description: Mesa's OpenGL headers
+Filename: ./mesa-dev_26.3.2-1_all.deb
+Size: 25332
+MD5sum: c7019627331950e9ff8b3501eca03b34
+SHA1: e805bff20a8a7cea26e9ed790e6257c044883240
+SHA256: 97268cb683bfd149a96149ed6eb02a6514453a69840ba427fda0154b28254035
+
+Package: mesa-opencl-icd-rusticl
+Architecture: aarch64
+Installed-Size: 20336
+Maintainer: @termux
+Version: 26.3.2-1
+Homepage: https://www.mesa3d.org
+Depends: clang (<< 22), libandroid-shmem, libc++, libclc, libdrm, libllvm (<< 22), zlib, zstd
+Description: Mesa's Rusticl OpenCL ICD
+Filename: ./mesa-opencl-icd-rusticl_26.3.2-1_aarch64.deb
+Size: 3371096
+MD5sum: ca8434994308aba92509c1102bf6d6ad
+SHA1: e5af4057b0b29f87e6cda7089c6d2464e8f9c4f8
+SHA256: 5ec358bf3778c5952198895b6dc881af77e783f94ce03c750f0c0569d74e621a
+
+Package: mesa-vulkan-icd-freedreno
+Architecture: aarch64
+Installed-Size: 13220
+Maintainer: @termux
+Version: 26.3.2-1
+Homepage: https://www.mesa3d.org
+Depends: libandroid-shmem, libc++, libdrm, libx11, libxcb, libxshmfence, libwayland, vulkan-loader-generic, zlib, zstd
+Breaks: mesa-vulkan-icd-freedreno-dri3
+Replaces: mesa-vulkan-icd-freedreno-dri3
+Provides: mesa-vulkan-icd-freedreno-dri3
+Description: Mesa's Freedreno Vulkan ICD
+Filename: ./mesa-vulkan-icd-freedreno_26.3.2-1_aarch64.deb
+Size: 1627824
+MD5sum: 157c37d1723c7f544a93fd9d5a237e25
+SHA1: f2549b99d466aa26baa034d5cfeefea9c5c070a0
+SHA256: 01d9f27bed1e86d3df1bf00ff8a4d64c80e2352f41a17d869db6072b1d882951
+
+Package: mesa-vulkan-icd-swrast
+Architecture: aarch64
+Installed-Size: 12456
+Maintainer: @termux
+Version: 26.3.2-1
+Homepage: https://www.mesa3d.org
+Depends: libandroid-shmem, libc++, libdrm, libllvm (<< 22), libx11, libxcb, libxshmfence, libwayland, ncurses, vulkan-loader-generic, zlib, zstd
+Description: Mesa's Swrast Vulkan ICD
+Filename: ./mesa-vulkan-icd-swrast_26.3.2-1_aarch64.deb
+Size: 1632360
+MD5sum: 0b378ba1a3637f1dec68cba9c454d7af
+SHA1: 7138b73eac5eb9ae23bc785d04c2e851662c2783
+SHA256: 86c79ce19c01ffee70a4a5bbef87597e45c43bb9a26c9c41f5f4d25bb891e80b
+
+Package: mesa-vulkan-icd-virtio
+Architecture: aarch64
+Installed-Size: 1408
+Maintainer: @termux
+Version: 26.3.2-1
+Homepage: https://www.mesa3d.org
+Depends: libandroid-shmem, zlib, zstd, libdrm, libxcb, libx11, libxshmfence, libwayland
+Description: Mesa's VirtIO Vulkan ICD
+Filename: ./mesa-vulkan-icd-virtio_26.3.2-1_aarch64.deb
+Size: 381528
+MD5sum: ce5075e0e9f69203a22066d612ad823d
+SHA1: bf221b68460310a2e3015bb640210aa5df85e7d9
+SHA256: 0955992d69b72c6f669d62111ee72014e38b28865b7ae6e7219b2378fbc45a3f
+
+Package: mesa
+Architecture: aarch64
+Installed-Size: 18052
+Maintainer: @termux
+Version: 26.3.2-1
+Homepage: https://www.mesa3d.org
+Breaks: osmesa, osmesa-demos
+Depends: libandroid-shmem, libc++, libdrm, libglvnd, libllvm (<< 22), libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, ncurses, vulkan-loader, zlib, zstd
+Conflicts: libmesa, ndk-sysroot (<= 25b), osmesa
+Replaces: libmesa, osmesa
+Suggests: mesa-dev
+Description: An open-source implementation of the OpenGL specification
+Filename: ./mesa_26.3.2-1_aarch64.deb
+Size: 3176304
+MD5sum: f7ba67eb88e9b5db83ab2a104ffecf99
+SHA1: e2ed401959a7a0c9bdc784bfc8eedb8c90361f5d
+SHA256: 465d6abb0f12e1733b792ae4420e6630ae9ed86a41f476dbbcfa7f0881cf6036
+
 Package: mruby-static
 Architecture: aarch64
 Installed-Size: 4140
