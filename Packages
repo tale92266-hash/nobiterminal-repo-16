@@ -953,6 +953,22 @@ MD5sum: d0401350756b561a109de48b348ff8b3
 SHA1: e566f001aac116e95069081a56a4e1979da10eaf
 SHA256: d50d7068e4a8126a6a1b2bfbc2a680f1033ad3365ddf726c2b0cedba0abda5ba
 
+Package: python-pip
+Architecture: all
+Installed-Size: 7776
+Maintainer: @termux
+Version: 26.3.1-1
+Homepage: https://pip.pypa.io/
+Breaks: python (<< 3.11.1-1)
+Depends: ca-certificates, python (>= 3.11.1-1)
+Recommends: clang, make, pkg-config
+Description: The PyPA recommended tool for installing Python packages
+Filename: ./python-pip_26.3.1-1_all.deb
+Size: 1124188
+MD5sum: 0516d3e242d064b1984dab23f0b83df1
+SHA1: a4dc6093c8ce7bba2fceff99ab73ffe4a24df928
+SHA256: cc0874d2a25a6842a019e680e58ac5a7795a1a04b46ebc5b77c9cb7f4e9e0819
+
 Package: pyunbound
 Architecture: aarch64
 Installed-Size: 24
