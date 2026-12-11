@@ -687,6 +687,20 @@ MD5sum: bcab147c61de4337d3f73f73a36cc1ad
 SHA1: d9dcc1fb4da75152e465a7e1b0ea4cd63ab97e33
 SHA256: f93cae1a11ce99a0ae06390d1fd0180f1742efc2d71266086e3314402024af4a
 
+Package: libzxing-cpp
+Architecture: aarch64
+Installed-Size: 2348
+Maintainer: @termux
+Version: 3.2.2-1
+Homepage: https://github.com/zxing-cpp/zxing-cpp
+Depends: libc++
+Description: An open-source, multi-format 1D/2D barcode image processing library implemented in C++
+Filename: ./libzxing-cpp_3.2.2-1_aarch64.deb
+Size: 814684
+MD5sum: f48c38a1c74f65c4ea745741b94e53ed
+SHA1: 1dc99a94db992c3ed76c3bccf81e4f82719a2873
+SHA256: 98f74fe9d23f87abcaaf801b1d142bb7eaef0d4e4e88b868e3b548ff62dafb0f
+
 Package: maintainerr
 Architecture: aarch64
 Installed-Size: 191980
