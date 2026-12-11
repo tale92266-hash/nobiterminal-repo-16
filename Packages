@@ -263,6 +263,19 @@ MD5sum: 5bb7d2f1feaf934d1d33ebf3fc6aa113
 SHA1: 3e1205f70c0eb4958ca90b2dca906a04e69af901
 SHA256: 91a1ac62f46d7c37e6fdbc5cb8233d155c2520492b34839e411808db1a2dc14c
 
+Package: fresh-editor
+Architecture: aarch64
+Installed-Size: 54512
+Maintainer: @termux
+Version: 0.5.11-1
+Homepage: https://getfresh.dev/
+Description: Text editor for your terminal: easy, powerful and fast
+Filename: ./fresh-editor_0.5.11-1_aarch64.deb
+Size: 13891328
+MD5sum: 3527bbc240f0aaa9475c9a4412cc672e
+SHA1: c58a1758a1359f0d78c83074e5c0da34cc731ff3
+SHA256: 902c218dbb8fded7547e4e100517d244a903cfaf697f41ba818f0e9fbbc40d7d
+
 Package: ghostscript
 Architecture: aarch64
 Installed-Size: 41760
