@@ -894,6 +894,21 @@ MD5sum: 6bed60abefff50a82eb720a8425d9d75
 SHA1: 09786d7049cec74610e7137df1c64537efe231d9
 SHA256: 8b53306a49120f1e1513d1a0682becfa22e5cc3fa65a2ee8ffb8d96449c0a005
 
+Package: orbiton
+Architecture: aarch64
+Installed-Size: 16480
+Maintainer: Alexander F. Rødseth <xyproto@archlinux.org>
+Version: 2.75.1-1
+Homepage: https://roboticoverlords.org/orbiton/
+Breaks: o, o-editor
+Replaces: o, o-editor
+Description: Small, fast and limited text editor
+Filename: ./orbiton_2.75.1-1_aarch64.deb
+Size: 5138720
+MD5sum: 16de3b34947828c0c92e66466c31e35c
+SHA1: 3ef838f49b8f70d571d97ceba015aa3a95382acc
+SHA256: 40110a2d187bf4b7f48e39bf55a45e6dc49c0a28cdeb3fc3dd70e07c4eeffdeb
+
 Package: pyunbound
 Architecture: aarch64
 Installed-Size: 24
