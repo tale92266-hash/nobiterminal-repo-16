@@ -1124,6 +1124,19 @@ MD5sum: bd78651b5e28b636b773d57c25f6f3c4
 SHA1: 26ee6bb2d27b9f5c9df5c234250528af54969bcf
 SHA256: 31054464d0b2bb4ce37af460fcbc3a25934dade1b515db0193baa5a67e722d70
 
+Package: qrcodegen
+Architecture: aarch64
+Installed-Size: 264
+Maintainer: @termux
+Version: 1.8.0-2
+Homepage: https://github.com/nayuki/QR-Code-generator
+Description: High-quality C and C++ QR Code generator library
+Filename: ./qrcodegen_1.8.0-2_aarch64.deb
+Size: 55320
+MD5sum: f107383268a36ecfa0a77551159ab8e8
+SHA1: e4b76d88285329c6e48b980af1b7fd8306d170e1
+SHA256: fa110263f8cb154c7388cf410aa0b7f411fd266aec81315a67637d9567d51f45
+
 Package: railway-cli
 Architecture: aarch64
 Installed-Size: 16716
