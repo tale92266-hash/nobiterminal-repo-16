@@ -472,6 +472,19 @@ MD5sum: 20e861e032ba69349f163297678d4321
 SHA1: aad5ebffd1a052c7c3bf2960a6c6ae5cf488f753
 SHA256: 35bde71b5897be1f9b31bccfaded072fb288b7c55f21cffe0cc011280feae010
 
+Package: iso-codes
+Architecture: all
+Installed-Size: 3056
+Maintainer: @termux
+Version: 4.20.1-2
+Homepage: https://salsa.debian.org/iso-codes-team/iso-codes
+Description: Lists of the country, language, and currency names
+Filename: ./iso-codes_4.20.1-2_all.deb
+Size: 258836
+MD5sum: 8e8aed302cfd6dc6ad280cf9c8327466
+SHA1: 3ef3aec362ed0d8b42bc25bc47de574bf08fac42
+SHA256: 7a3aeff4e6743056682fdc202163d55dcfdfe3eb3a5bad25724f32f56ce838b7
+
 Package: jfrog-cli
 Architecture: aarch64
 Installed-Size: 67564
