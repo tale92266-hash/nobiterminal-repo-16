@@ -263,6 +263,20 @@ MD5sum: 5bb7d2f1feaf934d1d33ebf3fc6aa113
 SHA1: 3e1205f70c0eb4958ca90b2dca906a04e69af901
 SHA256: 91a1ac62f46d7c37e6fdbc5cb8233d155c2520492b34839e411808db1a2dc14c
 
+Package: ghostscript
+Architecture: aarch64
+Installed-Size: 41760
+Maintainer: @termux
+Version: 10.08.1-1
+Homepage: https://www.ghostscript.com/
+Depends: fontconfig, freetype, jbig2dec, leptonica, libandroid-support, libc++, libiconv, libidn, libjpeg-turbo, libpng, libtiff, littlecms, openjpeg, zlib
+Description: Interpreter for the PostScript language and for PDF
+Filename: ./ghostscript_10.08.1-1_aarch64.deb
+Size: 20424032
+MD5sum: be18d9f2a2989eb459dbf8208007019e
+SHA1: c2709fc9aadd3510a51cdf780c5afa660a0eb131
+SHA256: 4a8642328b4bf21bdd732f453e0d400ac64aa255a92728026f7e8bd86ad5e0af
+
 Package: goreleaser
 Architecture: aarch64
 Installed-Size: 95724
