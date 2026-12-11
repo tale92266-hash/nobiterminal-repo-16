@@ -1388,6 +1388,20 @@ MD5sum: dfbac428467317cd0a03c0a4f1613498
 SHA1: e17aa0d5acf703e1a81b11bff2961807f67c76f7
 SHA256: 7a052f24ef7c3e49d55262cf86bc4bad5a00ee51efcf76c9430e357d0cb99f94
 
+Package: websocketpp
+Architecture: aarch64
+Installed-Size: 1192
+Maintainer: @termux
+Version: 0.8.2-2
+Homepage: https://www.zaphoyd.com/websocketpp/
+Depends: libasio, openssl, zlib
+Description: C++/Boost Asio based websocket client/server library
+Filename: ./websocketpp_0.8.2-2_aarch64.deb
+Size: 112052
+MD5sum: 88dbe4481489de8c8955221db23f0de2
+SHA1: b4bf2b77a24a330a3d5e5d152359b40fdd0405dd
+SHA256: 740bd2ec208d72b3ac01e9e9c6b027a5bdc5b336aa8a6820ea539772920e48d3
+
 Package: xxhash-static
 Architecture: aarch64
 Installed-Size: 52
