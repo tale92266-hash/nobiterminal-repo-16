@@ -743,6 +743,34 @@ MD5sum: f8344017b64e80eb07e2f4aca85cc6be
 SHA1: 2fdcba8a18f308bcd7e5b5ca763192dce7edde38
 SHA256: 71b65ba1e430f5c71cc4f966b516049a0f89319565fcc489c8b44dc5e3911960
 
+Package: mruby-static
+Architecture: aarch64
+Installed-Size: 4140
+Maintainer: @termux
+Version: 4.1.1-1
+Homepage: https://mruby.org/
+Depends: mruby (= 4.1.1-1)
+Description: Static libraries for mruby
+Filename: ./mruby-static_4.1.1-1_aarch64.deb
+Size: 652316
+MD5sum: bb656ddc22addd4bc47cb5b25c292fe4
+SHA1: 50be481b0339fc3095af39a0d0ba46cda9db9109
+SHA256: 4bd3ec33b1115c6dc726fea29ca430f2adb837e41c0b0df1e3b7d1306c2dac17
+
+Package: mruby
+Architecture: aarch64
+Installed-Size: 6176
+Maintainer: @termux
+Version: 4.1.1-1
+Homepage: https://mruby.org/
+Depends: libandroid-complex-math, readline
+Description: Lightweight implementation of the Ruby language
+Filename: ./mruby_4.1.1-1_aarch64.deb
+Size: 802264
+MD5sum: 532fc050c95f132d4f4bee0077bd77d3
+SHA1: e5855ffb7c0926db0847178f5a126ff2b49423a1
+SHA256: 63efd05df4277c812a92fe748213e3e194489063cc7afadcd90f5c05ebabd33f
+
 Package: pyunbound
 Architecture: aarch64
 Installed-Size: 24
