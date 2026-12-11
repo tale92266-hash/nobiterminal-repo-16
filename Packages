@@ -95,6 +95,20 @@ MD5sum: 83d535cba237637a2ce70d241b79aef3
 SHA1: db2cba88e4b767dcfa2b7703e5a9d87a8b966f35
 SHA256: f1172d159029e896b18ed4db64c34c37888dbd391317eaff5b10cb87f8028cfe
 
+Package: dos2unix
+Architecture: aarch64
+Installed-Size: 356
+Maintainer: @termux
+Version: 7.5.8-1
+Homepage: https://waterlander.net/dos2unix/
+Depends: libandroid-support
+Description: Converts between DOS and Unix text files
+Filename: ./dos2unix_7.5.8-1_aarch64.deb
+Size: 66824
+MD5sum: df7dcf66c1a567992fe71ea2316b91cb
+SHA1: 0e7e87cf56fe447a41de8d301dc1adf288c71725
+SHA256: db6c9d7a88eef03408312dc40805a11cb0ac1d2e32c5f91832863183d9dc80d6
+
 Package: dotnet-apphost-pack-11.0
 Architecture: aarch64
 Installed-Size: 8160
