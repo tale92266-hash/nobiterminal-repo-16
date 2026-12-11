@@ -277,6 +277,19 @@ MD5sum: be18d9f2a2989eb459dbf8208007019e
 SHA1: c2709fc9aadd3510a51cdf780c5afa660a0eb131
 SHA256: 4a8642328b4bf21bdd732f453e0d400ac64aa255a92728026f7e8bd86ad5e0af
 
+Package: goimports
+Architecture: aarch64
+Installed-Size: 7368
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.54.0-1
+Homepage: https://pkg.go.dev/golang.org/x/tools/cmd/goimports
+Description: Updates Go import lines, adding missing ones and removing unreferenced ones
+Filename: ./goimports_0.54.0-1_aarch64.deb
+Size: 1793648
+MD5sum: 1918239b3e1afe5cdfac3f44556e659c
+SHA1: e841debb1f86cf83ae194fde687f617bb1318c3f
+SHA256: 0f0b3dc6e8f87fdbef51c6feb3011f51bcdc592cb62326a37a2690a8cbeb13e6
+
 Package: goreleaser
 Architecture: aarch64
 Installed-Size: 95724
