@@ -1,3 +1,16 @@
+Package: flyctl
+Architecture: aarch64
+Installed-Size: 84296
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 0.5.30-1
+Homepage: https://fly.io
+Description: Command line tools for fly.io services
+Filename: ./flyctl_0.5.30-1_aarch64.deb
+Size: 18401520
+MD5sum: 5bb7d2f1feaf934d1d33ebf3fc6aa113
+SHA1: 3e1205f70c0eb4958ca90b2dca906a04e69af901
+SHA256: 91a1ac62f46d7c37e6fdbc5cb8233d155c2520492b34839e411808db1a2dc14c
+
 Package: goreleaser
 Architecture: aarch64
 Installed-Size: 95724
