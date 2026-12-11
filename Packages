@@ -826,6 +826,20 @@ MD5sum: bcab147c61de4337d3f73f73a36cc1ad
 SHA1: d9dcc1fb4da75152e465a7e1b0ea4cd63ab97e33
 SHA256: f93cae1a11ce99a0ae06390d1fd0180f1742efc2d71266086e3314402024af4a
 
+Package: libxml++-5.0
+Architecture: aarch64
+Installed-Size: 596
+Maintainer: @IntinteDAO
+Version: 5.6.1-2
+Homepage: https://libxmlplusplus.github.io/libxmlplusplus/
+Depends: libxml2, libiconv
+Description: A C++ wrapper for the libxml2 XML parser library (version 5.0)
+Filename: ./libxml++-5.0_5.6.1-2_aarch64.deb
+Size: 86668
+MD5sum: d2ae3f0da53c6880dcdf7b9e147a55f4
+SHA1: 68b2219ad1c1886611c951c0cb54b1b73f4790e1
+SHA256: beca05384591cf01d8a17cc15695e4962a34f2c58564e3095a07cac774edaf93
+
 Package: libzxing-cpp
 Architecture: aarch64
 Installed-Size: 2348
