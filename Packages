@@ -348,6 +348,19 @@ MD5sum: 4f45eae4d4f1170947c82e3609cb8266
 SHA1: cf339419416f47cb1761861276e08f519fd53812
 SHA256: e282664a875da77dd96ed4b77d9dc10b337a862ac77a3dc7ef27b5e95ee5ffb2
 
+Package: govulncheck
+Architecture: aarch64
+Installed-Size: 10872
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.11.0-1
+Homepage: https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck
+Description: Reports known vulnerabilities affecting Go code
+Filename: ./govulncheck_1.11.0-1_aarch64.deb
+Size: 3094184
+MD5sum: d92bce8e2af041b2659bfb5e7ddc6bb6
+SHA1: 1f50e81974656b78c614df442a43ad318b4081d0
+SHA256: d2094d50414ae93a966b884b5159d51e6907781042d3e297f35d74219c99b8a2
+
 Package: gpgv
 Architecture: aarch64
 Installed-Size: 528
