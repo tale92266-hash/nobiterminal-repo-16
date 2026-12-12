@@ -957,6 +957,21 @@ MD5sum: 80bbe654c810eb540c197007f6fd87f8
 SHA1: 8878d57a4eebb5f8a25ff628171688c13549f825
 SHA256: 52c54233016a50afc51260f4b2e7483901534e657517e931a52ca816ba0182e8
 
+Package: libghostty-vt
+Architecture: aarch64
+Installed-Size: 24956
+Maintainer: @termux
+Version: 1.1.0-1
+Homepage: https://ghostty.org
+Breaks: ghostty (<< 1.4.0-2), ghostty-static (<< 1.4.0-2)
+Replaces: ghostty (<< 1.4.0-2), ghostty-static (<< 1.4.0-2)
+Description: Terminal emulation library from the Ghostty project
+Filename: ./libghostty-vt_1.1.0-1_aarch64.deb
+Size: 3886896
+MD5sum: a181ea134f4f7c1a77996eae28a35329
+SHA1: 0e476a11739ee4710e0920e4166d02e981420ae7
+SHA256: d6f16dae1c7706b4067846421312ffd8db701b43fdd2962235d64d6a56629961
+
 Package: libixion-static
 Architecture: aarch64
 Installed-Size: 7004
