@@ -1778,6 +1778,20 @@ MD5sum: 8c155fb76e292e54aef72acd4136679b
 SHA1: 45e9a28f563c8a895a44302982435be0c3f8e199
 SHA256: 621345a2ac6366fffb7b669a539c6b5a5de9e22b2316ed8995e5538088d9661b
 
+Package: vulkan-tools
+Architecture: aarch64
+Installed-Size: 2316
+Maintainer: @termux
+Version: 1.4.371-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Tools
+Depends: libc++, libwayland, libx11, libxcb, vulkan-loader
+Description: Vulkan Tools and Utilities
+Filename: ./vulkan-tools_1.4.371-1_aarch64.deb
+Size: 416920
+MD5sum: 4a540ca83d2da08a1fd4c13e770fbd77
+SHA1: 59c4f7c1c6adb8e9c2790c7e5d09537a290d7bb2
+SHA256: 6a4ea385d75bc7dfc75efa45437caf3fe190b79bc45bd4eb63c12cb5d4599f4b
+
 Package: watchexec
 Architecture: aarch64
 Installed-Size: 8680
