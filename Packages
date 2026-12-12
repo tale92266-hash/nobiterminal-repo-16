@@ -682,6 +682,20 @@ MD5sum: 20e861e032ba69349f163297678d4321
 SHA1: aad5ebffd1a052c7c3bf2960a6c6ae5cf488f753
 SHA256: 35bde71b5897be1f9b31bccfaded072fb288b7c55f21cffe0cc011280feae010
 
+Package: gst-libav
+Architecture: aarch64
+Installed-Size: 272
+Maintainer: @termux
+Version: 1.28.10-1
+Homepage: https://gstreamer.freedesktop.org/modules/gst-libav.html
+Depends: ffmpeg, glib, gst-plugins-base, gstreamer
+Description: GStreamer Libav plug-in contains one plugin with a set of elements using the Libav library code
+Filename: ./gst-libav_1.28.10-1_aarch64.deb
+Size: 78084
+MD5sum: 436932bce5161755b67bf56dcb8f294c
+SHA1: 6ebd6489534c9ea90bcf1fb17d47d869ffadc2f1
+SHA256: 54b60d7f2664a076bb5e192c2044aba3f1ea4be9fcdfe9e35fa3160bb8e77dac
+
 Package: gst-plugins-bad
 Architecture: aarch64
 Installed-Size: 8396
