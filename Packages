@@ -682,6 +682,40 @@ MD5sum: 20e861e032ba69349f163297678d4321
 SHA1: aad5ebffd1a052c7c3bf2960a6c6ae5cf488f753
 SHA256: 35bde71b5897be1f9b31bccfaded072fb288b7c55f21cffe0cc011280feae010
 
+Package: gst-plugins-base
+Architecture: aarch64
+Installed-Size: 12432
+Maintainer: @termux
+Version: 1.28.10-1
+Homepage: https://gstreamer.freedesktop.org/
+Breaks: gst-plugins-base-dev
+Depends: glib, graphene, gstreamer, libandroid-shmem, libjpeg-turbo, libogg, libopus, libpng, libtheora, libvorbis, libx11, libxcb, libxext, libxi, libxv, zlib
+Recommends: opengl
+Replaces: gst-plugins-base-dev
+Description: GStreamer base plug-ins
+Filename: ./gst-plugins-base_1.28.10-1_aarch64.deb
+Size: 1995104
+MD5sum: f2a30daa8cf0af877c379b329cb155e8
+SHA1: 2eecae85c9e4459ed4dc1ef3cee5dbed5b3c8224
+SHA256: c4c3d89e26246092cb09a40d8d791afdc77f0413847ca4a966c4403efae2141a
+
+Package: gstreamer
+Architecture: aarch64
+Installed-Size: 9580
+Maintainer: @termux
+Version: 1.28.10-1
+Homepage: https://gstreamer.freedesktop.org/
+Breaks: gstreamer-dev
+Depends: glib
+Replaces: gstreamer-dev
+Suggests: gst-plugins-base, gst-plugins-libav, gst-plugins-good, gst-plugins-bad, gst-plugins-ugly
+Description: Open source multimedia framework
+Filename: ./gstreamer_1.28.10-1_aarch64.deb
+Size: 1347000
+MD5sum: 45052f50120193b2e3cdd5a33df90411
+SHA1: 5ca259fb88854a8fef4c351a151cd1846c6b6883
+SHA256: 65e868cb5ca57d268580242c9d4f380db2e6ec217a62c0a5fec2fa11c90055f6
+
 Package: iso-codes
 Architecture: all
 Installed-Size: 3056
