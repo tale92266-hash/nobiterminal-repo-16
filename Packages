@@ -699,6 +699,20 @@ MD5sum: f2a30daa8cf0af877c379b329cb155e8
 SHA1: 2eecae85c9e4459ed4dc1ef3cee5dbed5b3c8224
 SHA256: c4c3d89e26246092cb09a40d8d791afdc77f0413847ca4a966c4403efae2141a
 
+Package: gst-plugins-good
+Architecture: aarch64
+Installed-Size: 5260
+Maintainer: @termux
+Version: 1.28.10-1
+Homepage: https://gstreamer.freedesktop.org/
+Depends: glib, gst-plugins-base, gstreamer, libandroid-shmem, libbz2, libcaca, libflac, libjpeg-turbo, libmp3lame, libnettle, libpng, libvpx, libx11, libxext, libxfixes, libxml2, libmpg123, pulseaudio, zlib
+Description: GStreamer Good Plug-ins
+Filename: ./gst-plugins-good_1.28.10-1_aarch64.deb
+Size: 1512580
+MD5sum: 01f38c22030607fbf65eaca15d5c1127
+SHA1: fcf48f6e3e1e2224bb46745806ff082e1d1e1b9d
+SHA256: d024b245eed914e7623b867b55abfdb159a92c06c9a87b1e052afed639f9702c
+
 Package: gstreamer
 Architecture: aarch64
 Installed-Size: 9580
