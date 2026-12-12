@@ -729,6 +729,20 @@ MD5sum: 01f38c22030607fbf65eaca15d5c1127
 SHA1: fcf48f6e3e1e2224bb46745806ff082e1d1e1b9d
 SHA256: d024b245eed914e7623b867b55abfdb159a92c06c9a87b1e052afed639f9702c
 
+Package: gst-plugins-ugly
+Architecture: aarch64
+Installed-Size: 276
+Maintainer: @termux
+Version: 1.28.10-1
+Homepage: https://gstreamer.freedesktop.org/
+Depends: glib, gst-plugins-base
+Description: GStreamer Ugly Plug-ins
+Filename: ./gst-plugins-ugly_1.28.10-1_aarch64.deb
+Size: 77932
+MD5sum: b9f49d170aa069902dab696f1519308a
+SHA1: e00b8a0e42ec999985625563e374f0fbef7c0d0e
+SHA256: 4fc6d5288b6f413aa499cad450478a4e0c7e2b871bc2d4dffdceca21c43f5d7a
+
 Package: gstreamer
 Architecture: aarch64
 Installed-Size: 9580
