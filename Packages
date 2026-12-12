@@ -682,6 +682,22 @@ MD5sum: 20e861e032ba69349f163297678d4321
 SHA1: aad5ebffd1a052c7c3bf2960a6c6ae5cf488f753
 SHA256: 35bde71b5897be1f9b31bccfaded072fb288b7c55f21cffe0cc011280feae010
 
+Package: gst-plugins-bad
+Architecture: aarch64
+Installed-Size: 8396
+Maintainer: @termux
+Version: 1.28.10-1
+Homepage: https://gstreamer.freedesktop.org/
+Breaks: gst-plugins-bad-dev
+Depends: game-music-emu, glib, gst-plugins-base, gstreamer, libaom, libass, libbz2, libcairo, libcurl, libopus, librsvg, libsndfile, libsrt, libsrtp, libx11, libxml2, littlecms, openal-soft, openh264, openjpeg, openssl, pango
+Replaces: gst-plugins-bad-dev
+Description: GStreamer Bad Plug-ins
+Filename: ./gst-plugins-bad_1.28.10-1_aarch64.deb
+Size: 2039664
+MD5sum: 4bcd557769468a793f17f2fe4540e91b
+SHA1: b6dcc420cd14523437b9e306ad9abb83acbc6b71
+SHA256: 2ce9e1d4ade5f88f8a9c5c94c3edabb4fb316a1a8553f3cb565397c1acf7d418
+
 Package: gst-plugins-base
 Architecture: aarch64
 Installed-Size: 12432
