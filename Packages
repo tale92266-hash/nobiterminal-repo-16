@@ -587,6 +587,19 @@ MD5sum: 5cdc8071a8de9d8fa752c2d2b90e940c
 SHA1: 897d2b4d82b297bb29459ee2b3fbc26eaf345051
 SHA256: 02c11da799aa4540839bba836935e39a3a516a76eecb351ba6d8ba754f211852
 
+Package: gopls
+Architecture: aarch64
+Installed-Size: 33220
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.25.0-1
+Homepage: https://github.com/golang/tools
+Description: The official Go language server
+Filename: ./gopls_0.25.0-1_aarch64.deb
+Size: 8042548
+MD5sum: 32e31674ab1282a1213dbe475346a1b4
+SHA1: 456ea94bf2c927fe16e6f73ad2a4c3811ca5da8c
+SHA256: 5740d22663ce8157e9be5d2a6ae5c67676c5f9a696fc41a79c1147fc6e0f0fe9
+
 Package: goreleaser
 Architecture: aarch64
 Installed-Size: 95724
