@@ -1128,6 +1128,36 @@ MD5sum: 707151377edc1d48945b17731078cd78
 SHA1: 36c5c062e26e51a13196d197809f5ad6762d6ad2
 SHA256: ee1ceed832c040361554363877f6a9a139ae60a7b0c6cfc55d5c2618de9911db
 
+Package: libpluto-static
+Architecture: aarch64
+Installed-Size: 7812
+Maintainer: Komo @mbekkomo
+Version: 0.14.0-1
+Homepage: https://plutolang.github.io/
+Depends: libpluto (= 0.14.0-1)
+Description: Static libraries for libpluto
+Filename: ./libpluto-static_0.14.0-1_aarch64.deb
+Size: 1093032
+MD5sum: 40326f5a4e2d60380f4419988b5d908a
+SHA1: fe480840bd85db61d365464845123a31f580b12d
+SHA256: 3cb4be66ac32afa6d064d683610053c4da4dafc7c7fd16efb1d32605d7219077
+
+Package: libpluto
+Architecture: aarch64
+Installed-Size: 2376
+Maintainer: Komo @mbekkomo
+Version: 0.14.0-1
+Homepage: https://plutolang.github.io/
+Breaks: plutolang (<< 0.9.4-1)
+Depends: libc++
+Replaces: plutolang (<< 0.9.4-1)
+Description: Shared library for the Pluto interpreter
+Filename: ./libpluto_0.14.0-1_aarch64.deb
+Size: 733232
+MD5sum: f022f729a1c934abc8fdc3db06135a98
+SHA1: c564223355a8892cd0ce365574d5e1359e9a01b0
+SHA256: 4a6947e12578b6890a9003a2443c4dc97e388a3b5cfea547266393115cf8267e
+
 Package: librist
 Architecture: aarch64
 Installed-Size: 708
@@ -1464,6 +1494,20 @@ Size: 149420
 MD5sum: 6198fa3520d2e8d8d6cefeb4653e3597
 SHA1: 14e61e8bfbb8b747f965d98e612cafeacb211644
 SHA256: 9701be8f5b67f0a8366d0774849abc9c65de1fb99ab321364b17db438da0548c
+
+Package: plutolang
+Architecture: aarch64
+Installed-Size: 2312
+Maintainer: Komo @mbekkomo
+Version: 0.14.0-1
+Homepage: https://plutolang.github.io/
+Depends: readline, libpluto (= 0.14.0-1)
+Description: A superset of Lua 5.4 with a focus on general-purpose programming.
+Filename: ./plutolang_0.14.0-1_aarch64.deb
+Size: 656428
+MD5sum: 202d0e14ddae5315994b5dd35695d993
+SHA1: 073d9cd632106a304ac366944088ae3b3bc9f62c
+SHA256: 5fe5fb98c7789788493c451e0c70a0a4eaa4b99dd2907129bed2813434f9b93e
 
 Package: proot
 Architecture: aarch64
