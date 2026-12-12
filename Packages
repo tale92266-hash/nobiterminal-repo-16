@@ -743,6 +743,20 @@ MD5sum: b9f49d170aa069902dab696f1519308a
 SHA1: e00b8a0e42ec999985625563e374f0fbef7c0d0e
 SHA256: 4fc6d5288b6f413aa499cad450478a4e0c7e2b871bc2d4dffdceca21c43f5d7a
 
+Package: gst-python
+Architecture: aarch64
+Installed-Size: 212
+Maintainer: @termux
+Version: 1.28.10-1
+Homepage: https://gstreamer.freedesktop.org/
+Depends: gst-plugins-base, gst-plugins-bad, gstreamer, pygobject, python
+Description: Python bindings for GStreamer
+Filename: ./gst-python_1.28.10-1_aarch64.deb
+Size: 28144
+MD5sum: b1b14f9d4705f209298a0fbf9252fcf5
+SHA1: a3f5895c2e10713b39c150025873bca0b54a231b
+SHA256: af47fb262d979e2e1240a199a0197b38fcda8d4add1dc5ea501dc4f16ee7d120
+
 Package: gstreamer
 Architecture: aarch64
 Installed-Size: 9580
