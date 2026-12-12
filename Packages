@@ -427,6 +427,21 @@ MD5sum: 3527bbc240f0aaa9475c9a4412cc672e
 SHA1: c58a1758a1359f0d78c83074e5c0da34cc731ff3
 SHA256: 902c218dbb8fded7547e4e100517d244a903cfaf697f41ba818f0e9fbbc40d7d
 
+Package: frp
+Architecture: aarch64
+Installed-Size: 38976
+Maintainer: 2096779623 <admin@utermux.dev>
+Version: 0.72.1-1
+Homepage: https://github.com/fatedier/frp
+Breaks: frpc, frps
+Replaces: frpc, frps
+Description: A fast reverse proxy to expose a local server behind a NAT or firewall to the internet
+Filename: ./frp_0.72.1-1_aarch64.deb
+Size: 10084328
+MD5sum: a9e1365450937d062d9a87bdcb853b5c
+SHA1: fba34062b2f608efeb1409ca6953c93ed03257a7
+SHA256: a48cd1666924c40b74f1f1e3f042b9852864162102d6f685365ec502ad20db29
+
 Package: ghostscript
 Architecture: aarch64
 Installed-Size: 41760
