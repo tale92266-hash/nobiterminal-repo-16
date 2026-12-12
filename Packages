@@ -401,6 +401,19 @@ MD5sum: 5bb7d2f1feaf934d1d33ebf3fc6aa113
 SHA1: 3e1205f70c0eb4958ca90b2dca906a04e69af901
 SHA256: 91a1ac62f46d7c37e6fdbc5cb8233d155c2520492b34839e411808db1a2dc14c
 
+Package: flyctl
+Architecture: aarch64
+Installed-Size: 84024
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 0.5.31-1
+Homepage: https://fly.io
+Description: Command line tools for fly.io services
+Filename: ./flyctl_0.5.31-1_aarch64.deb
+Size: 18381312
+MD5sum: 809522a63b348f781982215aeb321be5
+SHA1: acde697765b2f2ff040efe6816b89c348c40bb20
+SHA256: 1e10a7826620ced2815204312ad5ee6fef60d9e9bbdaaeb7cd639e2e22a3d384
+
 Package: fresh-editor
 Architecture: aarch64
 Installed-Size: 54512
