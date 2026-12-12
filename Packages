@@ -277,6 +277,61 @@ MD5sum: 17cd024ea6078901f94581261ed9c741
 SHA1: 4b6ac75da506e52feb0ce90096e1d076237fcb66
 SHA256: c07dbf56957fcc6d6397231fc5c4ecd350cf5c35b0fbe5d033479512b9637d44
 
+Package: emscripten-binaryen
+Architecture: aarch64
+Installed-Size: 19220
+Maintainer: @termux
+Version: 7.0.5-1
+Homepage: https://emscripten.org
+Depends: libc++
+Description: Emscripten-compatible Binaryen
+Filename: ./emscripten-binaryen_7.0.5-1_aarch64.deb
+Size: 3792736
+MD5sum: 1524fbdf128df8040dc41c8b56fba772
+SHA1: 9bfa0e50a00578c92442f39cbfc38a3cd11789a5
+SHA256: 36bd1ee139f5094e5549a65e42b916c3fdfdd266756ed284dd4ac8aca3d52c5e
+
+Package: emscripten-llvm
+Architecture: aarch64
+Installed-Size: 180820
+Maintainer: @termux
+Version: 7.0.5-1
+Homepage: https://emscripten.org
+Depends: libc++
+Description: Emscripten-compatible LLVM
+Filename: ./emscripten-llvm_7.0.5-1_aarch64.deb
+Size: 38044852
+MD5sum: 011941f453f5bdfd6556b6c322956d1e
+SHA1: 3c69379003295954cdc9de2696706eef00b785c7
+SHA256: 4afe2d12574e200d7b665ecd31448360315759d18832be6f90f898c8a6debcc4
+
+Package: emscripten-tests-third-party
+Architecture: all
+Installed-Size: 83492
+Maintainer: @termux
+Version: 7.0.5-1
+Homepage: https://emscripten.org
+Description: Emscripten third party test suite files
+Filename: ./emscripten-tests-third-party_7.0.5-1_all.deb
+Size: 9609000
+MD5sum: 47ebc0debb832750c12c42608d4767a0
+SHA1: dc31d46f4549e7ad41b321e31ce1e6e8e77c9cee
+SHA256: 6ab0ba08680e078d89ed3b539b5d9c64a1a32420dc794ec3b08f73e1777a6a35
+
+Package: emscripten
+Architecture: all
+Installed-Size: 98536
+Maintainer: @termux
+Version: 7.0.5-1
+Homepage: https://emscripten.org
+Depends: nodejs-lts | nodejs, python, emscripten-binaryen, emscripten-llvm
+Description: Emscripten: An LLVM-to-WebAssembly Compiler
+Filename: ./emscripten_7.0.5-1_all.deb
+Size: 15622208
+MD5sum: 8831f17ee143f4f290bf7300b017caa4
+SHA1: cc67945f6dedba0f3057333487ffda2c517e3a5c
+SHA256: 904acb7868a10e9d6e793ca1a62c3c8a2ac2b7d6883f3dc13a37a01bbf5b65ba
+
 Package: erlang-doc
 Architecture: all
 Installed-Size: 122288
