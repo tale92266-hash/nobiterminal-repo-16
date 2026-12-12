@@ -1552,6 +1552,20 @@ MD5sum: d0401350756b561a109de48b348ff8b3
 SHA1: e566f001aac116e95069081a56a4e1979da10eaf
 SHA256: d50d7068e4a8126a6a1b2bfbc2a680f1033ad3365ddf726c2b0cedba0abda5ba
 
+Package: python-msal
+Architecture: all
+Installed-Size: 564
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.39.0-1
+Homepage: https://github.com/AzureAD/microsoft-authentication-library-for-python
+Depends: python, python-cryptography, python-pip
+Description: Microsoft Authentication Library (MSAL) for Python
+Filename: ./python-msal_1.39.0-1_all.deb
+Size: 94948
+MD5sum: d86f155c2ec0eaa985fed83bad7470d2
+SHA1: 67842d74bae6ddc3f0d24b0b30b7f16a8974eb99
+SHA256: 7b47ad1548532744963fb928ce1d9761fa517045652e14fdfb0b9dc530fc7b53
+
 Package: python-pip
 Architecture: all
 Installed-Size: 7776
