@@ -444,6 +444,20 @@ MD5sum: 809522a63b348f781982215aeb321be5
 SHA1: acde697765b2f2ff040efe6816b89c348c40bb20
 SHA256: 1e10a7826620ced2815204312ad5ee6fef60d9e9bbdaaeb7cd639e2e22a3d384
 
+Package: forgejo
+Architecture: aarch64
+Installed-Size: 126076
+Maintainer: @termux
+Version: 17.0.3-1
+Homepage: https://forgejo.org/
+Depends: dash, git
+Description: Forgejo is a self-hosted lightweight software forge.
+Filename: ./forgejo_17.0.3-1_aarch64.deb
+Size: 34591204
+MD5sum: a724e841aeb86c60ac5047e26f4dac4e
+SHA1: 7c13f7cb799310fd1acfe65196c441584fb93970
+SHA256: 7e0883ca9846016d72449911ec6ab41019c8a6d94d324bf62d9b2da9a5dd76c2
+
 Package: fresh-editor
 Architecture: aarch64
 Installed-Size: 54512
