@@ -486,6 +486,20 @@ MD5sum: a9e1365450937d062d9a87bdcb853b5c
 SHA1: fba34062b2f608efeb1409ca6953c93ed03257a7
 SHA256: a48cd1666924c40b74f1f1e3f042b9852864162102d6f685365ec502ad20db29
 
+Package: gh
+Architecture: aarch64
+Installed-Size: 42904
+Maintainer: Krishna kanhaiya @kcubeterm
+Version: 2.107.0-1
+Homepage: https://cli.github.com/
+Recommends: openssh
+Description: GitHub’s official command line tool
+Filename: ./gh_2.107.0-1_aarch64.deb
+Size: 10047472
+MD5sum: 76b296b16e1caae79b464f36e36699b7
+SHA1: d26f82f513020f61e44f0cb9dcb5bef0a216933a
+SHA256: 1f6b73b11cfffa06b3c8ad0255e489dc15fdf089e121779a87fac48dfd00242e
+
 Package: ghostscript
 Architecture: aarch64
 Installed-Size: 41760
