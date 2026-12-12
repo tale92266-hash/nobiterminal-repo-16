@@ -1765,6 +1765,19 @@ MD5sum: d5f64c3f44301b4a34ce78111c49f35a
 SHA1: d837abfaf36668b8fecab7f0505cbc8ab2c65cfa
 SHA256: aa044734af01ff69a3a7ec505e053259e8c4f4cbf7e8acef96115ac60941344d
 
+Package: vulkan-headers
+Architecture: all
+Installed-Size: 42120
+Maintainer: @termux
+Version: 1.4.371-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Headers
+Description: Vulkan Header files and API registry
+Filename: ./vulkan-headers_1.4.371-1_all.deb
+Size: 1973908
+MD5sum: 8c155fb76e292e54aef72acd4136679b
+SHA1: 45e9a28f563c8a895a44302982435be0c3f8e199
+SHA256: 621345a2ac6366fffb7b669a539c6b5a5de9e22b2316ed8995e5538088d9661b
+
 Package: watchexec
 Architecture: aarch64
 Installed-Size: 8680
