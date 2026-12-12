@@ -1085,6 +1085,21 @@ MD5sum: 9bb890e0d25dbbcc8936e99389306231
 SHA1: 7d2129162878e2f2d554803051abc79149938c50
 SHA256: d55c2f81189f97a19760677284d1382d547145cf570b3d3750b977b1a4bd7ca4
 
+Package: libmpdclient
+Architecture: aarch64
+Installed-Size: 548
+Maintainer: @termux
+Version: 2.28-1
+Homepage: https://www.musicpd.org/libs/libmpdclient/
+Breaks: libmpdclient-dev
+Replaces: libmpdclient-dev
+Description: Asynchronous API library for interfacing MPD in the C, C++ & Objective C languages
+Filename: ./libmpdclient_2.28-1_aarch64.deb
+Size: 73676
+MD5sum: 54baca6127a88242fd708388cc3c8c7c
+SHA1: 0d87cca72e1b7be88887850cbf9dddd5323c5833
+SHA256: edfff0afed3efacd4f7c990637c31195b43cd5c454d7c21bc07ec77d4624c5cd
+
 Package: liborcus-static
 Architecture: aarch64
 Installed-Size: 9968
